@@ -1,202 +1,202 @@
 {
-  "generated_at": "2026-12-01T07:13:23",
-  "as_of": "2026-11-30",
+  "generated_at": "2026-12-02T07:45:03",
+  "as_of": "2026-12-01",
   "targets": {
     "sjc_sell": {
       "name": "Vàng miếng SJC",
-      "last_price": 135.7,
+      "last_price": 135.3,
       "horizons": {
         "1": {
           "label": "1 ngày",
-          "target_date": "2026-12-01",
+          "target_date": "2026-12-02",
           "has_edge": true,
-          "model_return_pct": -0.00669784596597799,
-          "pred_return_pct": -0.00669784596597799,
-          "pred_price": 135.6909113274002,
-          "lo90": 133.51886497500155,
-          "hi90": 137.9142370857481,
-          "lo80": 134.2284632012543,
-          "hi80": 137.24997394923506,
-          "p_up": 0.464,
-          "p_down": 0.536,
+          "model_return_pct": -0.4466958514669544,
+          "pred_return_pct": -0.4466958514669544,
+          "pred_price": 134.6969683743193,
+          "lo90": 132.54527816657486,
+          "hi90": 136.8968291674059,
+          "lo80": 133.25099688186154,
+          "hi80": 136.23839736037112,
+          "p_up": 0.224,
+          "p_down": 0.776,
           "weights": {
-            "Naive": 0.03399779925773986,
-            "LinearRegression": 0.12615105970902046,
-            "ARIMA": 0.040680190262857616,
-            "RandomForest": 0.3491420159409776,
-            "XGBoost": 0.3118718674181059,
-            "ECM": 0.13815706741129846
+            "Naive": 0.03456263573025392,
+            "LinearRegression": 0.1286744622802153,
+            "ARIMA": 0.041839758973614735,
+            "RandomForest": 0.34852789587082905,
+            "XGBoost": 0.3104990082058825,
+            "ECM": 0.13589623893920447
           },
           "models": {
             "Naive": {
               "return_pct": 0.0,
-              "price": 135.7,
-              "corrected_price": 135.7
+              "price": 135.3,
+              "corrected_price": 135.3
             },
             "MovingAverage": {
-              "return_pct": -0.39873049947338757,
-              "price": 135.16000000000005,
-              "corrected_price": 134.8396602292077
+              "return_pct": -0.059145351421108217,
+              "price": 135.21999999999994,
+              "corrected_price": 134.9128011539158
             },
             "LinearRegression": {
-              "return_pct": -0.19331914048709747,
-              "price": 135.4379193340257,
-              "corrected_price": 135.4379193340257
+              "return_pct": -0.6264804001384867,
+              "price": 134.45502159428588,
+              "corrected_price": 134.45502159428588
             },
             "ARIMA": {
-              "return_pct": -0.020617452232040076,
-              "price": 135.6720250012862,
-              "corrected_price": 135.53057984060845
+              "return_pct": 0.044339005804116344,
+              "price": 135.36000397645324,
+              "corrected_price": 135.21736489657067
             },
             "RandomForest": {
-              "return_pct": 0.021036759736710608,
-              "price": 135.72854988584285,
-              "corrected_price": 135.72854988584285
+              "return_pct": -0.45015998601890705,
+              "price": 134.6923023709162,
+              "corrected_price": 134.6923023709162
             },
             "XGBoost": {
-              "return_pct": 0.05260496400296688,
-              "price": 135.7714037154548,
-              "corrected_price": 135.7714037154548
+              "return_pct": -0.47195255756378174,
+              "price": 134.6629526527019,
+              "corrected_price": 134.6629526527019
             },
             "ECM": {
-              "return_pct": -0.0070875883361900885,
-              "price": 135.6903824834568,
-              "corrected_price": 135.6903824834568
+              "return_pct": -0.4422016838467864,
+              "price": 134.70302201788675,
+              "corrected_price": 134.70302201788675
             }
           },
           "shap_top": [
             {
-              "feature": "xau_ret_2d",
-              "label": "XAU/USD thay đổi 2 phiên",
-              "value": 0.0298404450390386,
-              "contribution_pct": 0.0968945249915123,
-              "direction": "Tích cực (đẩy giá lên)"
+              "feature": "xau_ret_1d",
+              "label": "XAU/USD thay đổi phiên gần nhất",
+              "value": -0.012710711124460872,
+              "contribution_pct": -0.23815959692001346,
+              "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
-              "feature": "ret_lag2",
-              "label": "Giá trong nước thay đổi 2 phiên trước",
-              "value": 0.014069095448419944,
-              "contribution_pct": -0.06330372393131256,
+              "feature": "passthrough_gap_1d",
+              "label": "Giá TG quy đổi tăng nhanh hơn giá SJC (1 phiên)",
+              "value": -0.008404321122370995,
+              "contribution_pct": -0.05592009797692299,
+              "direction": "Tiêu cực (kéo giá xuống)"
+            },
+            {
+              "feature": "premium_chg_1d",
+              "label": "Premium thay đổi 1 phiên",
+              "value": 0.010034081641602022,
+              "contribution_pct": -0.047418009489774704,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "xau_ret_63d",
               "label": "XAU/USD thay đổi 3 tháng",
-              "value": -0.20717777087681633,
-              "contribution_pct": -0.04188593849539757,
+              "value": -0.19445010724877143,
+              "contribution_pct": -0.04674041271209717,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
-              "feature": "silver_ret_5d",
-              "label": "Giá bạc thay đổi 5 phiên",
-              "value": 0.04932964555385366,
-              "contribution_pct": 0.040145810693502426,
-              "direction": "Tích cực (đẩy giá lên)"
+              "feature": "policy_regime_3",
+              "label": "Giai đoạn Nghị định 232/2025",
+              "value": 1.0,
+              "contribution_pct": -0.04002553969621658,
+              "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "usdvnd_ret_5d",
               "label": "USD/VND thay đổi 5 phiên",
-              "value": 0.0031025815075977903,
-              "contribution_pct": 0.03383386880159378,
+              "value": 0.002982013324539068,
+              "contribution_pct": 0.03058467619121075,
               "direction": "Tích cực (đẩy giá lên)"
             },
             {
-              "feature": "xau_macd_hist",
-              "label": "MACD histogram vàng thế giới",
-              "value": -0.004679054411135369,
-              "contribution_pct": 0.031724490225315094,
-              "direction": "Tích cực (đẩy giá lên)"
+              "feature": "xau_vol21",
+              "label": "Biến động vàng thế giới 21 phiên",
+              "value": 0.02187263355976449,
+              "contribution_pct": -0.028132153674960136,
+              "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
-              "feature": "premium_chg_1d",
-              "label": "Premium thay đổi 1 phiên",
-              "value": -0.0037320007587260395,
-              "contribution_pct": 0.027439702302217484,
-              "direction": "Tích cực (đẩy giá lên)"
-            },
-            {
-              "feature": "passthrough_gap_1d",
-              "label": "Giá TG quy đổi tăng nhanh hơn giá SJC (1 phiên)",
-              "value": 0.003114547501704479,
-              "contribution_pct": 0.024715894833207134,
-              "direction": "Tích cực (đẩy giá lên)"
+              "feature": "premium_dev120",
+              "label": "Premium lệch trung bình 120 phiên",
+              "value": 0.09583757632294906,
+              "contribution_pct": -0.01902155764400959,
+              "direction": "Tiêu cực (kéo giá xuống)"
             }
           ],
           "shap_global": [
             {
               "feature": "xau_ret_1d",
               "label": "XAU/USD thay đổi phiên gần nhất",
-              "mean_abs_shap": 0.15052929520606995
+              "mean_abs_shap": 0.1521703451871872
             },
             {
               "feature": "xau_ret_2d",
               "label": "XAU/USD thay đổi 2 phiên",
-              "mean_abs_shap": 0.05540137737989426
+              "mean_abs_shap": 0.05424961447715759
             },
             {
               "feature": "passthrough_gap_1d",
               "label": "Giá TG quy đổi tăng nhanh hơn giá SJC (1 phiên)",
-              "mean_abs_shap": 0.04264349490404129
+              "mean_abs_shap": 0.04492832347750664
             },
             {
               "feature": "premium_chg_1d",
               "label": "Premium thay đổi 1 phiên",
-              "mean_abs_shap": 0.04058431461453438
+              "mean_abs_shap": 0.03666197508573532
             },
             {
               "feature": "gold_silver_ratio",
               "label": "Tỷ lệ vàng/bạc",
-              "mean_abs_shap": 0.036223504692316055
-            },
-            {
-              "feature": "silver_ret_5d",
-              "label": "Giá bạc thay đổi 5 phiên",
-              "mean_abs_shap": 0.021570594981312752
+              "mean_abs_shap": 0.03630460053682327
             },
             {
               "feature": "policy_regime_3",
               "label": "Giai đoạn Nghị định 232/2025",
-              "mean_abs_shap": 0.02051491104066372
+              "mean_abs_shap": 0.021543150767683983
             },
             {
               "feature": "ret_lag2",
               "label": "Giá trong nước thay đổi 2 phiên trước",
-              "mean_abs_shap": 0.018510350957512856
+              "mean_abs_shap": 0.02004445716738701
             },
             {
-              "feature": "passthrough_gap_5d",
-              "label": "Giá TG quy đổi tăng nhanh hơn giá SJC (5 phiên)",
-              "mean_abs_shap": 0.015373175032436848
+              "feature": "silver_ret_5d",
+              "label": "Giá bạc thay đổi 5 phiên",
+              "mean_abs_shap": 0.01974557526409626
             },
             {
               "feature": "xau_macd_hist",
               "label": "MACD histogram vàng thế giới",
-              "mean_abs_shap": 0.0147169791162014
+              "mean_abs_shap": 0.016346611082553864
             },
             {
               "feature": "xau_ret_63d",
               "label": "XAU/USD thay đổi 3 tháng",
-              "mean_abs_shap": 0.014626720920205116
-            },
-            {
-              "feature": "dom_ma20_50",
-              "label": "MA20 so với MA50 (giá trong nước)",
-              "mean_abs_shap": 0.01448205765336752
-            },
-            {
-              "feature": "dom_macd_hist",
-              "label": "MACD histogram giá trong nước",
-              "mean_abs_shap": 0.013521531596779823
+              "mean_abs_shap": 0.01559709943830967
             },
             {
               "feature": "premium_chg_5d",
               "label": "Premium thay đổi 5 phiên",
-              "mean_abs_shap": 0.012851870618760586
+              "mean_abs_shap": 0.014139455743134022
+            },
+            {
+              "feature": "passthrough_gap_5d",
+              "label": "Giá TG quy đổi tăng nhanh hơn giá SJC (5 phiên)",
+              "mean_abs_shap": 0.01404220424592495
+            },
+            {
+              "feature": "dom_ma20_50",
+              "label": "MA20 so với MA50 (giá trong nước)",
+              "mean_abs_shap": 0.013632381334900856
+            },
+            {
+              "feature": "dom_macd_hist",
+              "label": "MACD histogram giá trong nước",
+              "mean_abs_shap": 0.013519023545086384
             },
             {
               "feature": "xau_vol21",
               "label": "Biến động vàng thế giới 21 phiên",
-              "mean_abs_shap": 0.011165831238031387
+              "mean_abs_shap": 0.011365623213350773
             }
           ],
           "backtest": {
@@ -204,600 +204,600 @@
               {
                 "model": "Naive",
                 "MAE": 0.4731,
-                "RMSE": 1.0354,
-                "MAPE_%": 0.4993,
+                "RMSE": 1.0351,
+                "MAPE_%": 0.4992,
                 "DirAcc_%": NaN,
-                "DirBase_%": 55.3398,
+                "DirBase_%": 55.304,
                 "DirEdge_pp": NaN,
                 "Dir_p": NaN,
                 "TheilU": 1.0,
-                "N": 1827,
+                "N": 1828,
                 "DM_stat": NaN,
                 "DM_p": NaN
               },
               {
                 "model": "MovingAverage",
-                "MAE": 0.7863,
-                "RMSE": 1.6066,
-                "MAPE_%": 0.8243,
-                "DirAcc_%": 48.8673,
-                "DirBase_%": 55.3398,
-                "DirEdge_pp": -6.4725,
+                "MAE": 0.7859,
+                "RMSE": 1.6062,
+                "MAPE_%": 0.8239,
+                "DirAcc_%": 48.9004,
+                "DirBase_%": 55.304,
+                "DirEdge_pp": -6.4036,
                 "Dir_p": 1.0,
-                "TheilU": 1.5518,
-                "N": 1827,
-                "DM_stat": 7.0036,
+                "TheilU": 1.5517,
+                "N": 1828,
+                "DM_stat": 7.0032,
                 "DM_p": 0.0
               },
               {
                 "model": "LinearRegression",
-                "MAE": 0.4685,
-                "RMSE": 0.9549,
-                "MAPE_%": 0.5106,
-                "DirAcc_%": 63.8188,
-                "DirBase_%": 55.3398,
-                "DirEdge_pp": 8.479,
+                "MAE": 0.4684,
+                "RMSE": 0.9547,
+                "MAPE_%": 0.5105,
+                "DirAcc_%": 63.8422,
+                "DirBase_%": 55.304,
+                "DirEdge_pp": 8.5382,
                 "Dir_p": 0.0,
                 "TheilU": 0.9223,
-                "N": 1827,
-                "DM_stat": -2.1134,
+                "N": 1828,
+                "DM_stat": -2.1136,
                 "DM_p": 0.0347
               },
               {
                 "model": "ARIMA",
-                "MAE": 0.4868,
-                "RMSE": 1.0423,
-                "MAPE_%": 0.5131,
-                "DirAcc_%": 52.6861,
-                "DirBase_%": 55.3398,
-                "DirEdge_pp": -2.6537,
-                "Dir_p": 0.983,
+                "MAE": 0.4867,
+                "RMSE": 1.0421,
+                "MAPE_%": 0.513,
+                "DirAcc_%": 52.7167,
+                "DirBase_%": 55.304,
+                "DirEdge_pp": -2.5873,
+                "Dir_p": 0.9807,
                 "TheilU": 1.0068,
-                "N": 1827,
-                "DM_stat": 0.5714,
-                "DM_p": 0.5678
+                "N": 1828,
+                "DM_stat": 0.571,
+                "DM_p": 0.5681
               },
               {
                 "model": "RandomForest",
-                "MAE": 0.4444,
-                "RMSE": 0.9485,
+                "MAE": 0.4445,
+                "RMSE": 0.9484,
                 "MAPE_%": 0.4732,
-                "DirAcc_%": 65.89,
-                "DirBase_%": 55.3398,
-                "DirEdge_pp": 10.5502,
+                "DirAcc_%": 65.8473,
+                "DirBase_%": 55.304,
+                "DirEdge_pp": 10.5433,
                 "Dir_p": 0.0,
-                "TheilU": 0.9161,
-                "N": 1827,
-                "DM_stat": -3.9615,
+                "TheilU": 0.9162,
+                "N": 1828,
+                "DM_stat": -3.9596,
                 "DM_p": 0.0001
               },
               {
                 "model": "XGBoost",
-                "MAE": 0.4462,
-                "RMSE": 0.966,
+                "MAE": 0.4463,
+                "RMSE": 0.9659,
                 "MAPE_%": 0.4739,
-                "DirAcc_%": 66.6019,
-                "DirBase_%": 55.3398,
-                "DirEdge_pp": 11.2621,
+                "DirAcc_%": 66.5589,
+                "DirBase_%": 55.304,
+                "DirEdge_pp": 11.2549,
                 "Dir_p": 0.0,
-                "TheilU": 0.933,
-                "N": 1827,
-                "DM_stat": -4.7275,
+                "TheilU": 0.9331,
+                "N": 1828,
+                "DM_stat": -4.7242,
                 "DM_p": 0.0
               },
               {
                 "model": "ECM",
-                "MAE": 0.4494,
-                "RMSE": 0.9289,
+                "MAE": 0.4495,
+                "RMSE": 0.9287,
                 "MAPE_%": 0.4816,
-                "DirAcc_%": 66.2783,
-                "DirBase_%": 55.3398,
-                "DirEdge_pp": 10.9385,
+                "DirAcc_%": 66.2354,
+                "DirBase_%": 55.304,
+                "DirEdge_pp": 10.9314,
                 "Dir_p": 0.0,
                 "TheilU": 0.8972,
-                "N": 1827,
-                "DM_stat": -2.5941,
+                "N": 1828,
+                "DM_stat": -2.5922,
                 "DM_p": 0.0096
               },
               {
                 "model": "Ensemble_raw",
                 "MAE": 0.4461,
-                "RMSE": 0.9604,
-                "MAPE_%": 0.473,
-                "DirAcc_%": 65.8252,
-                "DirBase_%": 55.3398,
-                "DirEdge_pp": 10.4854,
+                "RMSE": 0.9602,
+                "MAPE_%": 0.4729,
+                "DirAcc_%": 65.7827,
+                "DirBase_%": 55.304,
+                "DirEdge_pp": 10.4787,
                 "Dir_p": 0.0,
                 "TheilU": 0.9276,
-                "N": 1827,
-                "DM_stat": -3.6876,
+                "N": 1828,
+                "DM_stat": -3.6866,
                 "DM_p": 0.0002
               },
               {
                 "model": "Ensemble",
-                "MAE": 0.4395,
-                "RMSE": 0.9384,
+                "MAE": 0.4396,
+                "RMSE": 0.9383,
                 "MAPE_%": 0.4675,
-                "DirAcc_%": 66.2136,
-                "DirBase_%": 55.3398,
-                "DirEdge_pp": 10.8738,
+                "DirAcc_%": 66.1708,
+                "DirBase_%": 55.304,
+                "DirEdge_pp": 10.8668,
                 "Dir_p": 0.0,
                 "TheilU": 0.9064,
-                "N": 1827,
-                "DM_stat": -3.2335,
+                "N": 1828,
+                "DM_stat": -3.2323,
                 "DM_p": 0.0012
               }
             ],
-            "coverage90": 0.9003895381190874,
-            "coverage80": 0.7979966611018364,
+            "coverage90": 0.9004449388209121,
+            "coverage80": 0.7981090100111234,
             "best_model": "ECM",
-            "ensemble_theilU": 0.906395353127661,
-            "ensemble_diracc": 66.2135922330097,
-            "dir_base": 55.33980582524271,
-            "dir_edge_pp": 10.873786407766994,
-            "ensemble_dm_p": 0.0012446965973898912,
-            "brier_skill": 0.12344599504852849,
+            "ensemble_theilU": 0.9064378519153586,
+            "ensemble_diracc": 66.17076326002588,
+            "dir_base": 55.30401034928849,
+            "dir_edge_pp": 10.866752910737388,
+            "ensemble_dm_p": 0.0012496454805431955,
+            "brier_skill": 0.12342970825662314,
             "locked": {
               "from": "2025-11-30",
-              "ensemble_theilU": 0.889189289405377,
-              "ensemble_dm_p": 0.01677008294297435,
-              "ensemble_diracc": 67.14285714285714,
-              "dir_base": 54.285714285714285,
-              "coverage90": 0.907258064516129,
-              "n": 248
+              "ensemble_theilU": 0.8892622882255212,
+              "ensemble_dm_p": 0.0168252183949338,
+              "ensemble_diracc": 66.82464454976304,
+              "dir_base": 54.502369668246445,
+              "coverage90": 0.9076305220883534,
+              "n": 249
             },
             "start": "2019-04-02"
           }
         },
         "5": {
           "label": "7 ngày",
-          "target_date": "2026-12-07",
+          "target_date": "2026-12-08",
           "has_edge": false,
-          "model_return_pct": -0.7530524456117852,
+          "model_return_pct": -0.7671333417627805,
           "pred_return_pct": 0.0,
-          "pred_price": 135.7,
-          "lo90": 129.4376873435431,
-          "hi90": 140.93933742198456,
-          "lo80": 132.31387339844412,
-          "hi80": 139.0031396790255,
+          "pred_price": 135.3,
+          "lo90": 129.13414437614048,
+          "hi90": 140.508394087066,
+          "lo80": 131.9371633213696,
+          "hi80": 138.5800976933782,
           "p_up": 0.408,
           "p_down": 0.592,
           "weights": {
-            "Naive": 0.37407140389450105,
-            "RandomForest": 0.27749486435227305,
-            "ECM": 0.3484337317532259
+            "Naive": 0.3738324574762505,
+            "RandomForest": 0.2775866074375625,
+            "ECM": 0.3485809350861869
           },
           "models": {
             "Naive": {
               "return_pct": 0.0,
-              "price": 135.7,
-              "corrected_price": 135.1397780281959
+              "price": 135.3,
+              "corrected_price": 134.76551327712818
             },
             "MovingAverage": {
-              "return_pct": -0.39873049947338757,
-              "price": 135.16000000000005,
-              "corrected_price": 134.36508925346774
+              "return_pct": -0.059145351421108217,
+              "price": 135.21999999999994,
+              "corrected_price": 134.43892243446686
             },
             "LinearRegression": {
-              "return_pct": -1.9268092445038816,
-              "price": 133.11034879349597,
-              "corrected_price": 133.11034879349597
+              "return_pct": -2.523275084981925,
+              "price": 131.9287210017429,
+              "corrected_price": 131.9287210017429
             },
             "ARIMA": {
-              "return_pct": 0.31028582267496063,
-              "price": 136.12171177895738,
-              "corrected_price": 135.2564992342896
+              "return_pct": 0.37135954556126505,
+              "price": 135.8033835681052,
+              "corrected_price": 134.96097242886674
             },
             "RandomForest": {
-              "return_pct": -0.6733477830623005,
-              "price": 134.78933646551158,
-              "corrected_price": 134.3466143391363
+              "return_pct": -0.6435087565689679,
+              "price": 134.43212806322148,
+              "corrected_price": 134.00939659292686
             },
             "XGBoost": {
-              "return_pct": -0.7031664717942476,
-              "price": 134.74915004465672,
-              "corrected_price": 134.74915004465672
+              "return_pct": -0.847815815359354,
+              "price": 134.15775411441817,
+              "corrected_price": 134.15775411441817
             },
             "ECM": {
-              "return_pct": -0.5867037584169182,
-              "price": 134.9061739804714,
-              "corrected_price": 134.4588383060446
+              "return_pct": -0.6771137481959157,
+              "price": 134.3869597476713,
+              "corrected_price": 133.9363518008717
             }
           },
           "shap_top": [
             {
               "feature": "xau_vol21",
               "label": "Biến động vàng thế giới 21 phiên",
-              "value": 0.02263538891214365,
-              "contribution_pct": -0.3037766218185425,
-              "direction": "Tiêu cực (kéo giá xuống)"
-            },
-            {
-              "feature": "dom_ma20_50",
-              "label": "MA20 so với MA50 (giá trong nước)",
-              "value": -0.02209284228695929,
-              "contribution_pct": -0.18252211809158325,
+              "value": 0.02187263355976449,
+              "contribution_pct": -0.31158193945884705,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "policy_regime_3",
               "label": "Giai đoạn Nghị định 232/2025",
               "value": 1.0,
-              "contribution_pct": -0.17774678766727448,
+              "contribution_pct": -0.18750904500484467,
+              "direction": "Tiêu cực (kéo giá xuống)"
+            },
+            {
+              "feature": "dom_ma20_50",
+              "label": "MA20 so với MA50 (giá trong nước)",
+              "value": -0.022191990477000045,
+              "contribution_pct": -0.17780645191669464,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "xau_ret_63d",
               "label": "XAU/USD thay đổi 3 tháng",
-              "value": -0.20717777087681633,
-              "contribution_pct": -0.16626407206058502,
-              "direction": "Tiêu cực (kéo giá xuống)"
-            },
-            {
-              "feature": "cpi_yoy",
-              "label": "CPI Mỹ (YoY)",
-              "value": 4.080556369412025,
-              "contribution_pct": -0.09162084758281708,
+              "value": -0.19445010724877143,
+              "contribution_pct": -0.1724100410938263,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "xau_ret_10d",
               "label": "XAU/USD thay đổi 10 phiên",
-              "value": -0.06467751980703795,
-              "contribution_pct": 0.0749436616897583,
+              "value": -0.06251617089296069,
+              "contribution_pct": 0.11924663186073303,
               "direction": "Tích cực (đẩy giá lên)"
             },
             {
-              "feature": "silver_ret_5d",
-              "label": "Giá bạc thay đổi 5 phiên",
-              "value": 0.04932964555385366,
-              "contribution_pct": 0.060830507427453995,
-              "direction": "Tích cực (đẩy giá lên)"
+              "feature": "cpi_yoy",
+              "label": "CPI Mỹ (YoY)",
+              "value": 4.080556369412025,
+              "contribution_pct": -0.07776431739330292,
+              "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "fed_funds_chg_63d",
               "label": "Lãi suất Fed thay đổi 3 tháng",
               "value": 0.25,
-              "contribution_pct": -0.05472994223237038,
+              "contribution_pct": -0.0555240772664547,
               "direction": "Tiêu cực (kéo giá xuống)"
+            },
+            {
+              "feature": "xau_ma20_gap",
+              "label": "Vàng thế giới so với MA20",
+              "value": -0.05313880273702065,
+              "contribution_pct": 0.05242148786783218,
+              "direction": "Tích cực (đẩy giá lên)"
             }
           ],
           "shap_global": [
             {
               "feature": "dom_ma20_50",
               "label": "MA20 so với MA50 (giá trong nước)",
-              "mean_abs_shap": 0.2145773470401764
+              "mean_abs_shap": 0.2167242020368576
             },
             {
               "feature": "gold_silver_ratio",
               "label": "Tỷ lệ vàng/bạc",
-              "mean_abs_shap": 0.20221272110939026
+              "mean_abs_shap": 0.20421305298805237
             },
             {
               "feature": "xau_vol21",
               "label": "Biến động vàng thế giới 21 phiên",
-              "mean_abs_shap": 0.17206557095050812
+              "mean_abs_shap": 0.17343345284461975
             },
             {
               "feature": "policy_regime_3",
               "label": "Giai đoạn Nghị định 232/2025",
-              "mean_abs_shap": 0.14063900709152222
+              "mean_abs_shap": 0.14616529643535614
             },
             {
               "feature": "cpi_yoy",
               "label": "CPI Mỹ (YoY)",
-              "mean_abs_shap": 0.11182927340269089
+              "mean_abs_shap": 0.10467713326215744
             },
             {
               "feature": "xau_ret_63d",
               "label": "XAU/USD thay đổi 3 tháng",
-              "mean_abs_shap": 0.05874175578355789
-            },
-            {
-              "feature": "dom_vol7",
-              "label": "Biến động giá SJC 7 phiên",
-              "mean_abs_shap": 0.0585661344230175
-            },
-            {
-              "feature": "ret_63d",
-              "label": "Giá trong nước thay đổi 3 tháng",
-              "mean_abs_shap": 0.05778100714087486
+              "mean_abs_shap": 0.06313695013523102
             },
             {
               "feature": "xau_ret_1d",
               "label": "XAU/USD thay đổi phiên gần nhất",
-              "mean_abs_shap": 0.055850282311439514
+              "mean_abs_shap": 0.05936300382018089
             },
             {
-              "feature": "premium_z60",
-              "label": "Premium so với trung bình 60 phiên (z-score)",
-              "mean_abs_shap": 0.049776338040828705
+              "feature": "dom_vol7",
+              "label": "Biến động giá SJC 7 phiên",
+              "mean_abs_shap": 0.05399852991104126
+            },
+            {
+              "feature": "ret_63d",
+              "label": "Giá trong nước thay đổi 3 tháng",
+              "mean_abs_shap": 0.053285177797079086
             },
             {
               "feature": "dom_vol21",
               "label": "Biến động giá SJC 21 phiên",
-              "mean_abs_shap": 0.047476064413785934
+              "mean_abs_shap": 0.04968244582414627
             },
             {
-              "feature": "xau_ma50_gap",
-              "label": "Vàng thế giới so với MA50",
-              "mean_abs_shap": 0.042230553925037384
+              "feature": "premium_z60",
+              "label": "Premium so với trung bình 60 phiên (z-score)",
+              "mean_abs_shap": 0.04774726182222366
             },
             {
               "feature": "fed_funds_chg_63d",
               "label": "Lãi suất Fed thay đổi 3 tháng",
-              "mean_abs_shap": 0.04133345186710358
+              "mean_abs_shap": 0.045139379799366
             },
             {
-              "feature": "passthrough_gap_1d",
-              "label": "Giá TG quy đổi tăng nhanh hơn giá SJC (1 phiên)",
-              "mean_abs_shap": 0.03743157908320427
+              "feature": "xau_ma50_gap",
+              "label": "Vàng thế giới so với MA50",
+              "mean_abs_shap": 0.037700653076171875
             },
             {
               "feature": "us10y",
               "label": "Lợi suất TPCP Mỹ 10 năm",
-              "mean_abs_shap": 0.03479820117354393
+              "mean_abs_shap": 0.03766755387187004
+            },
+            {
+              "feature": "passthrough_gap_1d",
+              "label": "Giá TG quy đổi tăng nhanh hơn giá SJC (1 phiên)",
+              "mean_abs_shap": 0.03608277812600136
             }
           ],
           "backtest": {
             "table": [
               {
                 "model": "Naive",
-                "MAE": 1.2398,
-                "RMSE": 2.43,
-                "MAPE_%": 1.2944,
+                "MAE": 1.2393,
+                "RMSE": 2.4293,
+                "MAPE_%": 1.2938,
                 "DirAcc_%": NaN,
-                "DirBase_%": 59.5821,
+                "DirBase_%": 59.6062,
                 "DirEdge_pp": NaN,
                 "Dir_p": NaN,
                 "TheilU": 1.0,
-                "N": 1781,
+                "N": 1782,
                 "DM_stat": NaN,
                 "DM_p": NaN
               },
               {
                 "model": "MovingAverage",
-                "MAE": 1.391,
-                "RMSE": 2.7165,
-                "MAPE_%": 1.4491,
-                "DirAcc_%": 46.806,
-                "DirBase_%": 59.5821,
-                "DirEdge_pp": -12.7761,
+                "MAE": 1.3906,
+                "RMSE": 2.7158,
+                "MAPE_%": 1.4486,
+                "DirAcc_%": 46.8377,
+                "DirBase_%": 59.6062,
+                "DirEdge_pp": -12.7685,
                 "Dir_p": 1.0,
                 "TheilU": 1.1179,
-                "N": 1781,
-                "DM_stat": 3.194,
+                "N": 1782,
+                "DM_stat": 3.1946,
                 "DM_p": 0.0014
               },
               {
                 "model": "LinearRegression",
-                "MAE": 1.5656,
-                "RMSE": 2.7211,
-                "MAPE_%": 1.7665,
-                "DirAcc_%": 55.5821,
-                "DirBase_%": 59.5821,
-                "DirEdge_pp": -4.0,
-                "Dir_p": 0.9996,
+                "MAE": 1.5651,
+                "RMSE": 2.7204,
+                "MAPE_%": 1.7658,
+                "DirAcc_%": 55.5489,
+                "DirBase_%": 59.6062,
+                "DirEdge_pp": -4.0573,
+                "Dir_p": 0.9997,
                 "TheilU": 1.1198,
-                "N": 1781,
-                "DM_stat": 3.6235,
+                "N": 1782,
+                "DM_stat": 3.6241,
                 "DM_p": 0.0003
               },
               {
                 "model": "ARIMA",
-                "MAE": 1.2782,
-                "RMSE": 2.4799,
-                "MAPE_%": 1.3352,
-                "DirAcc_%": 57.0746,
-                "DirBase_%": 59.5821,
-                "DirEdge_pp": -2.5075,
+                "MAE": 1.2777,
+                "RMSE": 2.4792,
+                "MAPE_%": 1.3347,
+                "DirAcc_%": 57.1002,
+                "DirBase_%": 59.6062,
+                "DirEdge_pp": -2.506,
                 "Dir_p": 0.9826,
                 "TheilU": 1.0205,
-                "N": 1781,
-                "DM_stat": 1.0687,
-                "DM_p": 0.2854
+                "N": 1782,
+                "DM_stat": 1.0691,
+                "DM_p": 0.2852
               },
               {
                 "model": "RandomForest",
-                "MAE": 1.2761,
-                "RMSE": 2.4747,
-                "MAPE_%": 1.3317,
-                "DirAcc_%": 54.4478,
-                "DirBase_%": 59.5821,
-                "DirEdge_pp": -5.1343,
+                "MAE": 1.2755,
+                "RMSE": 2.474,
+                "MAPE_%": 1.331,
+                "DirAcc_%": 54.4749,
+                "DirBase_%": 59.6062,
+                "DirEdge_pp": -5.1313,
                 "Dir_p": 1.0,
                 "TheilU": 1.0184,
-                "N": 1781,
-                "DM_stat": 1.2272,
-                "DM_p": 0.2199
+                "N": 1782,
+                "DM_stat": 1.227,
+                "DM_p": 0.22
               },
               {
                 "model": "XGBoost",
-                "MAE": 1.2555,
-                "RMSE": 2.4482,
-                "MAPE_%": 1.3142,
-                "DirAcc_%": 54.0896,
-                "DirBase_%": 59.5821,
-                "DirEdge_pp": -5.4925,
+                "MAE": 1.2549,
+                "RMSE": 2.4475,
+                "MAPE_%": 1.3135,
+                "DirAcc_%": 54.1169,
+                "DirBase_%": 59.6062,
+                "DirEdge_pp": -5.4893,
                 "Dir_p": 1.0,
                 "TheilU": 1.0075,
-                "N": 1781,
-                "DM_stat": 0.4692,
-                "DM_p": 0.639
+                "N": 1782,
+                "DM_stat": 0.469,
+                "DM_p": 0.6391
               },
               {
                 "model": "ECM",
                 "MAE": 1.2748,
-                "RMSE": 2.4161,
-                "MAPE_%": 1.3381,
-                "DirAcc_%": 57.8507,
-                "DirBase_%": 59.5821,
-                "DirEdge_pp": -1.7313,
+                "RMSE": 2.4156,
+                "MAPE_%": 1.3379,
+                "DirAcc_%": 57.8759,
+                "DirBase_%": 59.6062,
+                "DirEdge_pp": -1.7303,
                 "Dir_p": 0.9288,
-                "TheilU": 0.9943,
-                "N": 1781,
-                "DM_stat": -0.3527,
-                "DM_p": 0.7244
+                "TheilU": 0.9944,
+                "N": 1782,
+                "DM_stat": -0.3486,
+                "DM_p": 0.7274
               },
               {
                 "model": "Ensemble_raw",
-                "MAE": 1.2472,
-                "RMSE": 2.4305,
-                "MAPE_%": 1.3044,
-                "DirAcc_%": 58.8657,
-                "DirBase_%": 59.5821,
-                "DirEdge_pp": -0.7164,
-                "Dir_p": 0.7335,
+                "MAE": 1.2465,
+                "RMSE": 2.4298,
+                "MAPE_%": 1.3037,
+                "DirAcc_%": 58.8902,
+                "DirBase_%": 59.6062,
+                "DirEdge_pp": -0.716,
+                "Dir_p": 0.7334,
                 "TheilU": 1.0002,
-                "N": 1781,
-                "DM_stat": 0.0217,
-                "DM_p": 0.9827
+                "N": 1782,
+                "DM_stat": 0.0213,
+                "DM_p": 0.983
               },
               {
                 "model": "Ensemble",
-                "MAE": 1.2544,
-                "RMSE": 2.4357,
-                "MAPE_%": 1.3132,
-                "DirAcc_%": 54.1493,
-                "DirBase_%": 59.5821,
-                "DirEdge_pp": -5.4328,
+                "MAE": 1.2539,
+                "RMSE": 2.435,
+                "MAPE_%": 1.3125,
+                "DirAcc_%": 54.1766,
+                "DirBase_%": 59.6062,
+                "DirEdge_pp": -5.4296,
                 "Dir_p": 1.0,
                 "TheilU": 1.0023,
-                "N": 1781,
-                "DM_stat": 0.1303,
+                "N": 1782,
+                "DM_stat": 0.1302,
                 "DM_p": 0.8964
               }
             ],
-            "coverage90": 0.8958214081282198,
-            "coverage80": 0.8025186033199772,
+            "coverage90": 0.8958810068649885,
+            "coverage80": 0.8026315789473685,
             "best_model": "ECM",
-            "ensemble_theilU": 1.0023438260963449,
-            "ensemble_diracc": 54.149253731343286,
-            "dir_base": 59.582089552238806,
-            "dir_edge_pp": -5.432835820895521,
-            "ensemble_dm_p": 0.8963751596756185,
-            "brier_skill": -0.052865813136187434,
+            "ensemble_theilU": 1.002342998930233,
+            "ensemble_diracc": 54.17661097852029,
+            "dir_base": 59.60620525059666,
+            "dir_edge_pp": -5.429594272076366,
+            "ensemble_dm_p": 0.8964104747058472,
+            "brier_skill": -0.05329068974445961,
             "locked": {
               "from": "2025-11-30",
-              "ensemble_theilU": 1.005709308744271,
-              "ensemble_dm_p": 0.8463542614238067,
-              "ensemble_diracc": 56.30252100840336,
-              "dir_base": 57.14285714285714,
-              "coverage90": 0.9016393442622951,
-              "n": 244
+              "ensemble_theilU": 1.0057077436611592,
+              "ensemble_dm_p": 0.8463808224790923,
+              "ensemble_diracc": 56.48535564853556,
+              "dir_base": 56.903765690376574,
+              "coverage90": 0.9020408163265307,
+              "n": 245
             },
             "start": "2019-04-02"
           }
         },
         "21": {
           "label": "30 ngày",
-          "target_date": "2026-12-29",
+          "target_date": "2026-12-30",
           "has_edge": false,
-          "model_return_pct": -2.756307760953121,
+          "model_return_pct": -2.2177265533558392,
           "pred_return_pct": 0.0,
-          "pred_price": 135.7,
-          "lo90": 109.91365492568937,
-          "hi90": 156.85094964217973,
-          "lo80": 122.92981112159579,
-          "hi80": 145.33627115785316,
-          "p_up": 0.448,
-          "p_down": 0.552,
+          "pred_price": 135.3,
+          "lo90": 109.65599733679532,
+          "hi90": 156.23517339334134,
+          "lo80": 122.61582113989675,
+          "hi80": 144.86818657759082,
+          "p_up": 0.444,
+          "p_down": 0.556,
           "weights": {
-            "Naive": 0.5291284664311733,
-            "ECM": 0.4708715335688267
+            "Naive": 0.5279290589697841,
+            "ECM": 0.4720709410302158
           },
           "models": {
             "Naive": {
               "return_pct": 0.0,
-              "price": 135.7,
-              "corrected_price": 133.95661134303293
+              "price": 135.3,
+              "corrected_price": 133.5202712029677
             },
             "MovingAverage": {
-              "return_pct": -0.39873049947338757,
-              "price": 135.16000000000005,
-              "corrected_price": 133.3422402261694
+              "return_pct": -0.059145351421108217,
+              "price": 135.21999999999994,
+              "corrected_price": 133.35059801964582
             },
             "LinearRegression": {
-              "return_pct": -5.632127438220168,
-              "price": 128.26844475451662,
-              "corrected_price": 128.26844475451662
+              "return_pct": -5.071282711106321,
+              "price": 128.60963202001045,
+              "corrected_price": 128.60963202001045
             },
             "ARIMA": {
-              "return_pct": 1.608229734180922,
-              "price": 137.90001094696805,
-              "corrected_price": 134.72562259676818
+              "return_pct": 1.6700490350960833,
+              "price": 137.5785498359995,
+              "corrected_price": 134.3750530243872
             },
             "RandomForest": {
-              "return_pct": -2.163085464146432,
-              "price": 132.79621195487994,
-              "corrected_price": 132.79621195487994
+              "return_pct": -2.232636494838524,
+              "price": 132.31271452283264,
+              "corrected_price": 132.31271452283264
             },
             "XGBoost": {
-              "return_pct": -2.6286058127880096,
-              "price": 132.1794552438073,
-              "corrected_price": 132.1794552438073
+              "return_pct": -2.7149079367518425,
+              "price": 131.67614431862916,
+              "corrected_price": 131.67614431862916
             },
             "ECM": {
-              "return_pct": -3.2809183822669135,
-              "price": 131.32003813333253,
-              "corrected_price": 129.8578871443047
+              "return_pct": -2.1114054130754036,
+              "price": 132.47321592709574,
+              "corrected_price": 131.01657810159014
             }
           },
           "shap_top": [
             {
               "feature": "xau_vol21",
               "label": "Biến động vàng thế giới 21 phiên",
-              "value": 0.02263538891214365,
-              "contribution_pct": -0.7668523192405701,
+              "value": 0.02187263355976449,
+              "contribution_pct": -0.7654575109481812,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "spread_pct",
               "label": "Chênh lệch mua-bán SJC",
-              "value": 0.03316138540899042,
-              "contribution_pct": -0.7220265865325928,
+              "value": 0.03325942350332594,
+              "contribution_pct": -0.7506853342056274,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "cpi_yoy",
               "label": "CPI Mỹ (YoY)",
               "value": 4.080556369412025,
-              "contribution_pct": -0.28921520709991455,
+              "contribution_pct": -0.2778194844722748,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "fed_funds_chg_63d",
               "label": "Lãi suất Fed thay đổi 3 tháng",
               "value": 0.25,
-              "contribution_pct": -0.2585769295692444,
+              "contribution_pct": -0.2621053159236908,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "xau_ma50_gap",
               "label": "Vàng thế giới so với MA50",
-              "value": -0.09685198097128678,
-              "contribution_pct": -0.17858222126960754,
+              "value": -0.09934187868534838,
+              "contribution_pct": -0.17768172919750214,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "policy_regime_2",
               "label": "Giai đoạn NHNN bán vàng trực tiếp",
               "value": 0.0,
-              "contribution_pct": -0.17076608538627625,
-              "direction": "Tiêu cực (kéo giá xuống)"
-            },
-            {
-              "feature": "xau_ret_21d",
-              "label": "XAU/USD thay đổi 1 tháng",
-              "value": -0.10133364500965314,
-              "contribution_pct": -0.15954196453094482,
+              "contribution_pct": -0.17441748082637787,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "dom_macd",
               "label": "MACD giá trong nước",
-              "value": -0.014649745776111247,
-              "contribution_pct": -0.1518094688653946,
+              "value": -0.014322129774444314,
+              "contribution_pct": -0.17033270001411438,
+              "direction": "Tiêu cực (kéo giá xuống)"
+            },
+            {
+              "feature": "xau_ret_21d",
+              "label": "XAU/USD thay đổi 1 tháng",
+              "value": -0.07435854227141725,
+              "contribution_pct": -0.16199074685573578,
               "direction": "Tiêu cực (kéo giá xuống)"
             }
           ],
@@ -805,225 +805,225 @@
             {
               "feature": "gold_silver_ratio",
               "label": "Tỷ lệ vàng/bạc",
-              "mean_abs_shap": 0.9282727837562561
+              "mean_abs_shap": 0.8942735195159912
             },
             {
               "feature": "spread_pct",
               "label": "Chênh lệch mua-bán SJC",
-              "mean_abs_shap": 0.7229081392288208
+              "mean_abs_shap": 0.7449513673782349
             },
             {
               "feature": "xau_vol21",
               "label": "Biến động vàng thế giới 21 phiên",
-              "mean_abs_shap": 0.5147419571876526
+              "mean_abs_shap": 0.5138179659843445
             },
             {
               "feature": "cpi_yoy",
               "label": "CPI Mỹ (YoY)",
-              "mean_abs_shap": 0.4044576585292816
+              "mean_abs_shap": 0.40404918789863586
             },
             {
               "feature": "fed_funds_chg_63d",
               "label": "Lãi suất Fed thay đổi 3 tháng",
-              "mean_abs_shap": 0.34559106826782227
+              "mean_abs_shap": 0.3517286777496338
             },
             {
               "feature": "dom_macd",
               "label": "MACD giá trong nước",
-              "mean_abs_shap": 0.26286616921424866
+              "mean_abs_shap": 0.2651202082633972
             },
             {
               "feature": "policy_regime_2",
               "label": "Giai đoạn NHNN bán vàng trực tiếp",
-              "mean_abs_shap": 0.16150636970996857
+              "mean_abs_shap": 0.16532467305660248
             },
             {
               "feature": "dom_ma20_50",
               "label": "MA20 so với MA50 (giá trong nước)",
-              "mean_abs_shap": 0.1523686945438385
+              "mean_abs_shap": 0.16287386417388916
             },
             {
               "feature": "xau_ret_21d",
               "label": "XAU/USD thay đổi 1 tháng",
-              "mean_abs_shap": 0.14124368131160736
-            },
-            {
-              "feature": "xau_rsi14",
-              "label": "RSI(14) vàng thế giới",
-              "mean_abs_shap": 0.13518120348453522
+              "mean_abs_shap": 0.15051214396953583
             },
             {
               "feature": "gold_volume_z",
               "label": "Khối lượng giao dịch vàng (z-score)",
-              "mean_abs_shap": 0.133745014667511
-            },
-            {
-              "feature": "xau_ma50_gap",
-              "label": "Vàng thế giới so với MA50",
-              "mean_abs_shap": 0.13290096819400787
+              "mean_abs_shap": 0.13960480690002441
             },
             {
               "feature": "dom_atr14",
               "label": "ATR(14) giá trong nước",
-              "mean_abs_shap": 0.1268579512834549
+              "mean_abs_shap": 0.12766312062740326
             },
             {
-              "feature": "dom_ma50_gap",
-              "label": "Giá trong nước so với MA50",
-              "mean_abs_shap": 0.11335516721010208
+              "feature": "xau_rsi14",
+              "label": "RSI(14) vàng thế giới",
+              "mean_abs_shap": 0.1271287351846695
+            },
+            {
+              "feature": "xau_ma50_gap",
+              "label": "Vàng thế giới so với MA50",
+              "mean_abs_shap": 0.12534022331237793
             },
             {
               "feature": "vix_chg_5d",
               "label": "VIX thay đổi 5 phiên",
-              "mean_abs_shap": 0.10714633017778397
+              "mean_abs_shap": 0.10626740008592606
+            },
+            {
+              "feature": "dom_ma50_gap",
+              "label": "Giá trong nước so với MA50",
+              "mean_abs_shap": 0.09117726981639862
             }
           ],
           "backtest": {
             "table": [
               {
                 "model": "Naive",
-                "MAE": 3.0421,
-                "RMSE": 5.236,
-                "MAPE_%": 3.112,
+                "MAE": 3.0439,
+                "RMSE": 5.2365,
+                "MAPE_%": 3.1128,
                 "DirAcc_%": NaN,
-                "DirBase_%": 66.1485,
+                "DirBase_%": 66.1105,
                 "DirEdge_pp": NaN,
                 "Dir_p": NaN,
                 "TheilU": 1.0,
-                "N": 1769,
+                "N": 1770,
                 "DM_stat": NaN,
                 "DM_p": NaN
               },
               {
                 "model": "MovingAverage",
-                "MAE": 3.1998,
-                "RMSE": 5.4555,
-                "MAPE_%": 3.2586,
-                "DirAcc_%": 41.7386,
-                "DirBase_%": 66.1485,
-                "DirEdge_pp": -24.4099,
+                "MAE": 3.2019,
+                "RMSE": 5.4564,
+                "MAPE_%": 3.2596,
+                "DirAcc_%": 41.7146,
+                "DirBase_%": 66.1105,
+                "DirEdge_pp": -24.3959,
                 "Dir_p": 1.0,
-                "TheilU": 1.0419,
-                "N": 1769,
-                "DM_stat": 2.8911,
-                "DM_p": 0.0039
+                "TheilU": 1.042,
+                "N": 1770,
+                "DM_stat": 2.898,
+                "DM_p": 0.0038
               },
               {
                 "model": "LinearRegression",
-                "MAE": 4.0374,
-                "RMSE": 6.226,
-                "MAPE_%": 4.5164,
-                "DirAcc_%": 51.5832,
-                "DirBase_%": 66.1485,
-                "DirEdge_pp": -14.5653,
+                "MAE": 4.0381,
+                "RMSE": 6.2255,
+                "MAPE_%": 4.516,
+                "DirAcc_%": 51.611,
+                "DirBase_%": 66.1105,
+                "DirEdge_pp": -14.4994,
                 "Dir_p": 1.0,
-                "TheilU": 1.1891,
-                "N": 1769,
-                "DM_stat": 2.7602,
-                "DM_p": 0.0058
+                "TheilU": 1.1889,
+                "N": 1770,
+                "DM_stat": 2.7585,
+                "DM_p": 0.0059
               },
               {
                 "model": "ARIMA",
-                "MAE": 3.1232,
-                "RMSE": 5.4782,
-                "MAPE_%": 3.2023,
-                "DirAcc_%": 64.882,
-                "DirBase_%": 66.1485,
-                "DirEdge_pp": -1.2666,
-                "Dir_p": 0.8729,
-                "TheilU": 1.0463,
-                "N": 1769,
-                "DM_stat": 0.8019,
-                "DM_p": 0.4227
+                "MAE": 3.1263,
+                "RMSE": 5.4805,
+                "MAPE_%": 3.2041,
+                "DirAcc_%": 64.8446,
+                "DirBase_%": 66.1105,
+                "DirEdge_pp": -1.2658,
+                "Dir_p": 0.8727,
+                "TheilU": 1.0466,
+                "N": 1770,
+                "DM_stat": 0.8083,
+                "DM_p": 0.419
               },
               {
                 "model": "RandomForest",
-                "MAE": 3.1453,
-                "RMSE": 5.6664,
-                "MAPE_%": 3.2055,
-                "DirAcc_%": 59.8733,
-                "DirBase_%": 66.1485,
-                "DirEdge_pp": -6.2752,
+                "MAE": 3.1461,
+                "RMSE": 5.6659,
+                "MAPE_%": 3.2056,
+                "DirAcc_%": 59.8964,
+                "DirBase_%": 66.1105,
+                "DirEdge_pp": -6.214,
                 "Dir_p": 1.0,
-                "TheilU": 1.0822,
-                "N": 1769,
-                "DM_stat": 1.1308,
-                "DM_p": 0.2583
+                "TheilU": 1.082,
+                "N": 1770,
+                "DM_stat": 1.1285,
+                "DM_p": 0.2592
               },
               {
                 "model": "XGBoost",
-                "MAE": 2.8944,
-                "RMSE": 5.2794,
-                "MAPE_%": 2.9861,
-                "DirAcc_%": 60.9096,
-                "DirBase_%": 66.1485,
-                "DirEdge_pp": -5.2389,
+                "MAE": 2.8957,
+                "RMSE": 5.2793,
+                "MAPE_%": 2.9866,
+                "DirAcc_%": 60.9321,
+                "DirBase_%": 66.1105,
+                "DirEdge_pp": -5.1784,
                 "Dir_p": 1.0,
-                "TheilU": 1.0083,
-                "N": 1769,
-                "DM_stat": 0.1185,
-                "DM_p": 0.9057
+                "TheilU": 1.0082,
+                "N": 1770,
+                "DM_stat": 0.1169,
+                "DM_p": 0.907
               },
               {
                 "model": "ECM",
-                "MAE": 2.8868,
-                "RMSE": 5.1106,
-                "MAPE_%": 3.0281,
-                "DirAcc_%": 66.3788,
-                "DirBase_%": 66.1485,
-                "DirEdge_pp": 0.2303,
-                "Dir_p": 0.4306,
-                "TheilU": 0.976,
-                "N": 1769,
-                "DM_stat": -0.4137,
-                "DM_p": 0.6791
+                "MAE": 2.8862,
+                "RMSE": 5.1093,
+                "MAPE_%": 3.0272,
+                "DirAcc_%": 66.3982,
+                "DirBase_%": 66.1105,
+                "DirEdge_pp": 0.2877,
+                "Dir_p": 0.4108,
+                "TheilU": 0.9757,
+                "N": 1770,
+                "DM_stat": -0.4196,
+                "DM_p": 0.6748
               },
               {
                 "model": "Ensemble_raw",
-                "MAE": 2.9627,
+                "MAE": 2.964,
                 "RMSE": 5.2355,
-                "MAPE_%": 3.0614,
-                "DirAcc_%": 62.464,
-                "DirBase_%": 66.1485,
-                "DirEdge_pp": -3.6845,
-                "Dir_p": 0.9994,
-                "TheilU": 0.9999,
-                "N": 1769,
-                "DM_stat": -0.0021,
-                "DM_p": 0.9983
+                "MAPE_%": 3.0619,
+                "DirAcc_%": 62.4856,
+                "DirBase_%": 66.1105,
+                "DirEdge_pp": -3.6249,
+                "Dir_p": 0.9993,
+                "TheilU": 0.9998,
+                "N": 1770,
+                "DM_stat": -0.0042,
+                "DM_p": 0.9966
               },
               {
                 "model": "Ensemble",
                 "MAE": 2.9507,
-                "RMSE": 5.3015,
-                "MAPE_%": 3.0612,
-                "DirAcc_%": 60.852,
-                "DirBase_%": 66.1485,
-                "DirEdge_pp": -5.2965,
+                "RMSE": 5.3004,
+                "MAPE_%": 3.0607,
+                "DirAcc_%": 60.8746,
+                "DirBase_%": 66.1105,
+                "DirEdge_pp": -5.2359,
                 "Dir_p": 1.0,
-                "TheilU": 1.0125,
-                "N": 1769,
-                "DM_stat": 0.2113,
-                "DM_p": 0.8327
+                "TheilU": 1.0122,
+                "N": 1770,
+                "DM_stat": 0.2062,
+                "DM_p": 0.8366
               }
             ],
-            "coverage90": 0.8772542175683536,
-            "coverage80": 0.7993019197207679,
+            "coverage90": 0.8773255813953489,
+            "coverage80": 0.7994186046511628,
             "best_model": "ECM",
-            "ensemble_theilU": 1.012509348192374,
-            "ensemble_diracc": 60.85204375359816,
-            "dir_base": 66.14853195164075,
-            "dir_edge_pp": -5.296488198042592,
-            "ensemble_dm_p": 0.8326941937714644,
-            "brier_skill": -0.09456919402132469,
+            "ensemble_theilU": 1.0122058013319453,
+            "ensemble_diracc": 60.87456846950518,
+            "dir_base": 66.11047180667434,
+            "dir_edge_pp": -5.235903337169168,
+            "ensemble_dm_p": 0.8366325644946759,
+            "brier_skill": -0.09356272979706914,
             "locked": {
               "from": "2025-11-30",
-              "ensemble_theilU": 1.0905207590099817,
-              "ensemble_dm_p": 0.4391048544031423,
-              "ensemble_diracc": 45.81497797356828,
-              "dir_base": 67.40088105726872,
-              "coverage90": 0.9078947368421053,
-              "n": 228
+              "ensemble_theilU": 1.0897890470413156,
+              "ensemble_dm_p": 0.44241147666786795,
+              "ensemble_diracc": 46.05263157894737,
+              "dir_base": 67.54385964912281,
+              "coverage90": 0.9082969432314411,
+              "n": 229
             },
             "start": "2019-04-02"
           }
@@ -1033,120 +1033,120 @@
         {
           "feature": "gold_silver_ratio",
           "label": "Tỷ lệ vàng/bạc",
-          "value": 84.5024321681178,
-          "z_1y": 2.532619917322399,
+          "value": 83.95963694630258,
+          "z_1y": 2.424891238949882,
           "unusual": true,
           "in_model_top10": true
         },
         {
           "feature": "premium_pct",
           "label": "Domestic Gold Premium (%)",
-          "value": 0.19638311077081294,
-          "z_1y": 1.720238609784813,
+          "value": 0.19894342185124048,
+          "z_1y": 1.7651199844466288,
           "unusual": true,
           "in_model_top10": false
         },
         {
-          "feature": "xau_ret_2d",
-          "label": "XAU/USD thay đổi 2 phiên",
-          "value": 0.0298404450390386,
-          "z_1y": 1.2173361024913358,
-          "unusual": false,
-          "in_model_top10": true
-        },
-        {
-          "feature": "ret_lag2",
-          "label": "Giá trong nước thay đổi 2 phiên trước",
-          "value": 0.014069095448419944,
-          "z_1y": 1.0415782972820231,
-          "unusual": false,
-          "in_model_top10": true
-        },
-        {
-          "feature": "passthrough_gap_5d",
-          "label": "Giá TG quy đổi tăng nhanh hơn giá SJC (5 phiên)",
-          "value": 0.02761399112571361,
-          "z_1y": 1.0296397257551606,
-          "unusual": false,
-          "in_model_top10": true
-        },
-        {
-          "feature": "vix",
-          "label": "VIX (tâm lý sợ hãi)",
-          "value": 21.959999084472656,
-          "z_1y": 0.9770534170385001,
-          "unusual": false,
-          "in_model_top10": false
-        },
-        {
-          "feature": "xau_ret_5d",
-          "label": "XAU/USD thay đổi 5 phiên",
-          "value": 0.035626751921359556,
-          "z_1y": 0.9757797536355364,
-          "unusual": false,
-          "in_model_top10": false
-        },
-        {
-          "feature": "us10y_chg_21d",
-          "label": "Lợi suất 10Y thay đổi 1 tháng",
-          "value": -0.06599998474121094,
-          "z_1y": -0.7597081422680659,
-          "unusual": false,
-          "in_model_top10": false
-        },
-        {
-          "feature": "xau_macd_hist",
-          "label": "MACD histogram vàng thế giới",
-          "value": -0.004679054411135369,
-          "z_1y": -0.7387299183665591,
-          "unusual": false,
-          "in_model_top10": true
-        },
-        {
-          "feature": "dxy_ret_5d",
-          "label": "DXY thay đổi 5 phiên",
-          "value": 0.005887642694450079,
-          "z_1y": 0.6487223045910008,
-          "unusual": false,
-          "in_model_top10": false
-        },
-        {
-          "feature": "silver_ret_5d",
-          "label": "Giá bạc thay đổi 5 phiên",
-          "value": 0.04932964555385366,
-          "z_1y": 0.5885271384222208,
-          "unusual": false,
-          "in_model_top10": true
-        },
-        {
-          "feature": "premium_chg_1d",
-          "label": "Premium thay đổi 1 phiên",
-          "value": -0.0037320007587260395,
-          "z_1y": -0.18771216128575272,
-          "unusual": false,
-          "in_model_top10": true
-        },
-        {
-          "feature": "passthrough_gap_1d",
-          "label": "Giá TG quy đổi tăng nhanh hơn giá SJC (1 phiên)",
-          "value": 0.003114547501704479,
-          "z_1y": 0.17912454231005256,
-          "unusual": false,
+          "feature": "xau_ret_63d",
+          "label": "XAU/USD thay đổi 3 tháng",
+          "value": -0.19445010724877143,
+          "z_1y": -1.553236003644801,
+          "unusual": true,
           "in_model_top10": true
         },
         {
           "feature": "usdvnd_ret_21d",
           "label": "USD/VND thay đổi 1 tháng",
-          "value": -0.001044952394947174,
-          "z_1y": 0.1504210080044911,
+          "value": 0.0023616418572380837,
+          "z_1y": 0.7285962468942674,
           "unusual": false,
           "in_model_top10": false
         },
         {
           "feature": "xau_ret_1d",
           "label": "XAU/USD thay đổi phiên gần nhất",
-          "value": 0.0009062286064764891,
-          "z_1y": 0.08278811427476061,
+          "value": -0.012710711124460872,
+          "z_1y": -0.6557848656087003,
+          "unusual": false,
+          "in_model_top10": true
+        },
+        {
+          "feature": "premium_chg_1d",
+          "label": "Premium thay đổi 1 phiên",
+          "value": 0.010034081641602022,
+          "z_1y": 0.46538326516258305,
+          "unusual": false,
+          "in_model_top10": true
+        },
+        {
+          "feature": "passthrough_gap_1d",
+          "label": "Giá TG quy đổi tăng nhanh hơn giá SJC (1 phiên)",
+          "value": -0.008404321122370995,
+          "z_1y": -0.4448909789771909,
+          "unusual": false,
+          "in_model_top10": true
+        },
+        {
+          "feature": "xau_macd_hist",
+          "label": "MACD histogram vàng thế giới",
+          "value": -0.0028222979484363525,
+          "z_1y": -0.3969888329113049,
+          "unusual": false,
+          "in_model_top10": true
+        },
+        {
+          "feature": "dxy_ret_5d",
+          "label": "DXY thay đổi 5 phiên",
+          "value": 0.003912930573777729,
+          "z_1y": 0.39096293356620154,
+          "unusual": false,
+          "in_model_top10": false
+        },
+        {
+          "feature": "us10y_chg_21d",
+          "label": "Lợi suất 10Y thay đổi 1 tháng",
+          "value": 0.125,
+          "z_1y": 0.28514376399921265,
+          "unusual": false,
+          "in_model_top10": false
+        },
+        {
+          "feature": "vix",
+          "label": "VIX (tâm lý sợ hãi)",
+          "value": 19.260000228881836,
+          "z_1y": 0.2534187797209408,
+          "unusual": false,
+          "in_model_top10": false
+        },
+        {
+          "feature": "xau_ret_2d",
+          "label": "XAU/USD thay đổi 2 phiên",
+          "value": -0.005537917580927143,
+          "z_1y": -0.1687286643101662,
+          "unusual": false,
+          "in_model_top10": true
+        },
+        {
+          "feature": "xau_ret_5d",
+          "label": "XAU/USD thay đổi 5 phiên",
+          "value": -0.008774734201333345,
+          "z_1y": -0.1483284110005537,
+          "unusual": false,
+          "in_model_top10": false
+        },
+        {
+          "feature": "ret_lag2",
+          "label": "Giá trong nước thay đổi 2 phiên trước",
+          "value": -0.002208318895228878,
+          "z_1y": -0.12200181582425759,
+          "unusual": false,
+          "in_model_top10": true
+        },
+        {
+          "feature": "silver_ret_5d",
+          "label": "Giá bạc thay đổi 5 phiên",
+          "value": -0.0008578724291705697,
+          "z_1y": 0.04437597162651474,
           "unusual": false,
           "in_model_top10": true
         },
@@ -1163,18 +1163,18 @@
         "63": {
           "label": "3 tháng",
           "h": 63,
-          "target_date": "2027-02-25",
-          "price_now": 135.70000000000002,
-          "lo": 109.65930972030421,
-          "hi": 167.92454782879625,
-          "lo_pct": -19.18989703735874,
-          "hi_pct": 23.74690333735905,
+          "target_date": "2027-02-26",
+          "price_now": 135.30000000000004,
+          "lo": 109.36516818517295,
+          "hi": 167.38501210005765,
+          "lo_pct": -19.168390107041454,
+          "hi_pct": 23.713977901003403,
           "level": 0.8,
-          "coverage": 0.6666666666666666,
-          "coverage_locked": 0.9157894736842105,
-          "n_eval": 1932,
-          "n_locked": 190,
-          "hist_up_share": 0.7116977225672878,
+          "coverage": 0.6668391101914123,
+          "coverage_locked": 0.9162303664921466,
+          "n_eval": 1933,
+          "n_locked": 191,
+          "hist_up_share": 0.7113295395757889,
           "hist_up_by_year": {
             "2019": 0.6984126984126984,
             "2020": 0.782608695652174,
@@ -1183,24 +1183,24 @@
             "2023": 0.8207171314741036,
             "2024": 0.7142857142857143,
             "2025": 0.9921568627450981,
-            "2026": 0.16766467065868262
+            "2026": 0.16666666666666666
           }
         },
         "105": {
           "label": "5 tháng",
           "h": 105,
-          "target_date": "2027-04-26",
-          "price_now": 135.70000000000002,
-          "lo": 100.02063000491165,
-          "hi": 184.10691873362262,
-          "lo_pct": -26.292829767935423,
-          "hi_pct": 35.67201085749638,
+          "target_date": "2027-04-27",
+          "price_now": 135.30000000000004,
+          "lo": 99.79650435991032,
+          "hi": 183.4341805598737,
+          "lo_pct": -26.24057327427177,
+          "hi_pct": 35.57589102725325,
           "level": 0.8,
-          "coverage": 0.6375661375661376,
+          "coverage": 0.6377578001057641,
           "coverage_locked": 1.0,
-          "n_eval": 1890,
-          "n_locked": 148,
-          "hist_up_share": 0.7804232804232805,
+          "n_eval": 1891,
+          "n_locked": 149,
+          "hist_up_share": 0.7800105764145955,
           "hist_up_by_year": {
             "2019": 1.0,
             "2020": 0.758893280632411,
@@ -1209,111 +1209,111 @@
             "2023": 0.896414342629482,
             "2024": 0.7182539682539683,
             "2025": 0.996078431372549,
-            "2026": 0.032
+            "2026": 0.031746031746031744
           }
         }
       }
     },
     "ring_sell": {
       "name": "Vàng nhẫn 9999",
-      "last_price": 133.7,
+      "last_price": 131.6,
       "horizons": {
         "1": {
           "label": "1 ngày",
-          "target_date": "2026-12-01",
+          "target_date": "2026-12-02",
           "has_edge": true,
-          "model_return_pct": -0.1777807849977052,
-          "pred_return_pct": -0.1777807849977052,
-          "pred_price": 133.46251825146518,
-          "lo90": 131.45893953694056,
-          "hi90": 135.71203548394536,
-          "lo80": 132.1020421281039,
-          "hi80": 135.2604001968383,
-          "p_up": 0.332,
-          "p_down": 0.668,
+          "model_return_pct": -0.29792517874313823,
+          "pred_return_pct": -0.29792517874313823,
+          "pred_price": 131.20851392213987,
+          "lo90": 128.99115811119304,
+          "hi90": 133.49048648347855,
+          "lo80": 129.83056550260284,
+          "hi80": 133.00473403301405,
+          "p_up": 0.288,
+          "p_down": 0.712,
           "weights": {
-            "Naive": 0.03587087794805696,
-            "LinearRegression": 0.3058375849468238,
-            "XGBoost": 0.5464298302473891,
-            "ECM": 0.11186170685773021
+            "Naive": 0.04068557124274084,
+            "LinearRegression": 0.3338022205583215,
+            "XGBoost": 0.504194152177157,
+            "ECM": 0.1213180560217807
           },
           "models": {
             "Naive": {
               "return_pct": 0.0,
-              "price": 133.7,
-              "corrected_price": 133.59054034748584
+              "price": 131.6,
+              "corrected_price": 131.46047655151713
             },
             "LinearRegression": {
-              "return_pct": -0.08049583478755538,
-              "price": 133.59242037325726,
-              "corrected_price": 133.72194090529635
+              "return_pct": -0.15579444199934972,
+              "price": 131.3951341405775,
+              "corrected_price": 131.48882753560153
             },
             "XGBoost": {
-              "return_pct": -0.27119824662804604,
-              "price": 133.33789917173996,
-              "corrected_price": 133.33789917173996
+              "return_pct": -0.4138445947319269,
+              "price": 131.0565058995013,
+              "corrected_price": 131.0565058995013
             },
             "ECM": {
-              "return_pct": -0.221551152900948,
-              "price": 133.40411399902413,
-              "corrected_price": 133.32200031968623
+              "return_pct": -0.3810073040710476,
+              "price": 131.09954837187763,
+              "corrected_price": 130.9859419624518
             }
           },
           "shap_top": [
             {
-              "feature": "premium_pct",
-              "label": "Domestic Gold Premium (%)",
-              "value": 0.17875034568944503,
-              "contribution_pct": -0.06592746078968048,
-              "direction": "Tiêu cực (kéo giá xuống)"
-            },
-            {
-              "feature": "xau_ret_2d",
-              "label": "XAU/USD thay đổi 2 phiên",
-              "value": 0.0298404450390386,
-              "contribution_pct": 0.05688485130667686,
-              "direction": "Tích cực (đẩy giá lên)"
-            },
-            {
               "feature": "xau_ret_1d",
               "label": "XAU/USD thay đổi phiên gần nhất",
-              "value": 0.0009062286064764891,
-              "contribution_pct": -0.054631959646940224,
+              "value": -0.012710711124460872,
+              "contribution_pct": -0.20608280599117276,
               "direction": "Tiêu cực (kéo giá xuống)"
-            },
-            {
-              "feature": "usdvnd_ret_5d",
-              "label": "USD/VND thay đổi 5 phiên",
-              "value": 0.0031025815075977903,
-              "contribution_pct": 0.04896223172545433,
-              "direction": "Tích cực (đẩy giá lên)"
             },
             {
               "feature": "dom_ma20_50",
               "label": "MA20 so với MA50 (giá trong nước)",
-              "value": -0.02668547330027926,
-              "contribution_pct": -0.04522508755326271,
-              "direction": "Tiêu cực (kéo giá xuống)"
-            },
-            {
-              "feature": "dxy_ret_1d",
-              "label": "DXY thay đổi 1 phiên",
-              "value": 0.0039628554778339264,
-              "contribution_pct": -0.03816179186105728,
-              "direction": "Tiêu cực (kéo giá xuống)"
-            },
-            {
-              "feature": "premium_chg_1d",
-              "label": "Premium thay đổi 1 phiên",
-              "value": 0.005108361620116408,
-              "contribution_pct": -0.03768143057823181,
+              "value": -0.026885405065821377,
+              "contribution_pct": -0.06611964851617813,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "passthrough_gap_1d",
               "label": "Giá TG quy đổi tăng nhanh hơn giá SJC (1 phiên)",
-              "value": -0.004343127279668124,
-              "contribution_pct": -0.03669317066669464,
+              "value": 0.004475112430228911,
+              "contribution_pct": 0.06560341268777847,
+              "direction": "Tích cực (đẩy giá lên)"
+            },
+            {
+              "feature": "premium_pct",
+              "label": "Domestic Gold Premium (%)",
+              "value": 0.16615635118716354,
+              "contribution_pct": -0.06371462345123291,
+              "direction": "Tiêu cực (kéo giá xuống)"
+            },
+            {
+              "feature": "premium_chg_1d",
+              "label": "Premium thay đổi 1 phiên",
+              "value": -0.005230375312679225,
+              "contribution_pct": 0.04513249546289444,
+              "direction": "Tích cực (đẩy giá lên)"
+            },
+            {
+              "feature": "usdvnd_ret_5d",
+              "label": "USD/VND thay đổi 5 phiên",
+              "value": 0.002982013324539068,
+              "contribution_pct": 0.040302615612745285,
+              "direction": "Tích cực (đẩy giá lên)"
+            },
+            {
+              "feature": "premium_z60",
+              "label": "Premium so với trung bình 60 phiên (z-score)",
+              "value": 1.418905654659446,
+              "contribution_pct": -0.03934318944811821,
+              "direction": "Tiêu cực (kéo giá xuống)"
+            },
+            {
+              "feature": "dxy_ret_1d",
+              "label": "DXY thay đổi 1 phiên",
+              "value": 0.0032421462533713807,
+              "contribution_pct": -0.03931895270943642,
               "direction": "Tiêu cực (kéo giá xuống)"
             }
           ],
@@ -1321,224 +1321,224 @@
             {
               "feature": "xau_ret_1d",
               "label": "XAU/USD thay đổi phiên gần nhất",
-              "mean_abs_shap": 0.1666819006204605
-            },
-            {
-              "feature": "premium_chg_1d",
-              "label": "Premium thay đổi 1 phiên",
-              "mean_abs_shap": 0.09242597222328186
+              "mean_abs_shap": 0.1648012101650238
             },
             {
               "feature": "passthrough_gap_1d",
               "label": "Giá TG quy đổi tăng nhanh hơn giá SJC (1 phiên)",
-              "mean_abs_shap": 0.05671847239136696
+              "mean_abs_shap": 0.09367307275533676
+            },
+            {
+              "feature": "premium_chg_1d",
+              "label": "Premium thay đổi 1 phiên",
+              "mean_abs_shap": 0.05677928403019905
             },
             {
               "feature": "vix_chg_5d",
               "label": "VIX thay đổi 5 phiên",
-              "mean_abs_shap": 0.042125534266233444
-            },
-            {
-              "feature": "xau_ret_2d",
-              "label": "XAU/USD thay đổi 2 phiên",
-              "mean_abs_shap": 0.03931457921862602
+              "mean_abs_shap": 0.04468270018696785
             },
             {
               "feature": "dxy_ret_1d",
               "label": "DXY thay đổi 1 phiên",
-              "mean_abs_shap": 0.033683452755212784
+              "mean_abs_shap": 0.03803294152021408
             },
             {
               "feature": "dom_ma20_50",
               "label": "MA20 so với MA50 (giá trong nước)",
-              "mean_abs_shap": 0.02797439880669117
+              "mean_abs_shap": 0.03531595692038536
+            },
+            {
+              "feature": "xau_ret_2d",
+              "label": "XAU/USD thay đổi 2 phiên",
+              "mean_abs_shap": 0.033344849944114685
             },
             {
               "feature": "premium_pct",
               "label": "Domestic Gold Premium (%)",
-              "mean_abs_shap": 0.027938278391957283
+              "mean_abs_shap": 0.0314633771777153
             },
             {
               "feature": "dom_macd_hist",
               "label": "MACD histogram giá trong nước",
-              "mean_abs_shap": 0.02550884336233139
-            },
-            {
-              "feature": "us10y_chg_21d",
-              "label": "Lợi suất 10Y thay đổi 1 tháng",
-              "mean_abs_shap": 0.022319605574011803
+              "mean_abs_shap": 0.02431955374777317
             },
             {
               "feature": "xau_bb_pctb",
               "label": "Vị trí trong dải Bollinger (vàng thế giới)",
-              "mean_abs_shap": 0.0212391447275877
-            },
-            {
-              "feature": "cpi_yoy",
-              "label": "CPI Mỹ (YoY)",
-              "mean_abs_shap": 0.02015569992363453
+              "mean_abs_shap": 0.022139616310596466
             },
             {
               "feature": "xau_rsi14",
               "label": "RSI(14) vàng thế giới",
-              "mean_abs_shap": 0.018444720655679703
+              "mean_abs_shap": 0.021613862365484238
             },
             {
-              "feature": "usdvnd_ret_5d",
-              "label": "USD/VND thay đổi 5 phiên",
-              "mean_abs_shap": 0.016170334070920944
+              "feature": "cpi_yoy",
+              "label": "CPI Mỹ (YoY)",
+              "mean_abs_shap": 0.021537775173783302
+            },
+            {
+              "feature": "premium_z60",
+              "label": "Premium so với trung bình 60 phiên (z-score)",
+              "mean_abs_shap": 0.018979020416736603
+            },
+            {
+              "feature": "us10y_chg_21d",
+              "label": "Lợi suất 10Y thay đổi 1 tháng",
+              "mean_abs_shap": 0.016790257766842842
             },
             {
               "feature": "ret_lag2",
               "label": "Giá trong nước thay đổi 2 phiên trước",
-              "mean_abs_shap": 0.014581969007849693
+              "mean_abs_shap": 0.0166049562394619
             }
           ],
           "backtest": {
             "table": [
               {
                 "model": "Naive",
-                "MAE": 1.1441,
-                "RMSE": 2.0188,
-                "MAPE_%": 0.7455,
+                "MAE": 1.1468,
+                "RMSE": 2.019,
+                "MAPE_%": 0.7479,
                 "DirAcc_%": NaN,
-                "DirBase_%": 51.89,
+                "DirBase_%": 51.7123,
                 "DirEdge_pp": NaN,
                 "Dir_p": NaN,
                 "TheilU": 1.0,
-                "N": 358,
+                "N": 359,
                 "DM_stat": NaN,
                 "DM_p": NaN
               },
               {
                 "model": "LinearRegression",
-                "MAE": 1.131,
-                "RMSE": 1.8343,
-                "MAPE_%": 0.7355,
-                "DirAcc_%": 69.4158,
-                "DirBase_%": 51.89,
-                "DirEdge_pp": 17.5258,
+                "MAE": 1.1332,
+                "RMSE": 1.8344,
+                "MAPE_%": 0.7376,
+                "DirAcc_%": 69.5205,
+                "DirBase_%": 51.7123,
+                "DirEdge_pp": 17.8082,
                 "Dir_p": 0.0,
                 "TheilU": 0.9086,
-                "N": 358,
-                "DM_stat": -1.7573,
-                "DM_p": 0.0797
+                "N": 359,
+                "DM_stat": -1.7642,
+                "DM_p": 0.0786
               },
               {
                 "model": "XGBoost",
-                "MAE": 1.0613,
-                "RMSE": 1.8621,
-                "MAPE_%": 0.6882,
-                "DirAcc_%": 71.8213,
-                "DirBase_%": 51.89,
-                "DirEdge_pp": 19.9313,
+                "MAE": 1.0649,
+                "RMSE": 1.8635,
+                "MAPE_%": 0.6912,
+                "DirAcc_%": 71.5753,
+                "DirBase_%": 51.7123,
+                "DirEdge_pp": 19.863,
                 "Dir_p": 0.0,
-                "TheilU": 0.9224,
-                "N": 358,
-                "DM_stat": -3.4204,
+                "TheilU": 0.923,
+                "N": 359,
+                "DM_stat": -3.4048,
                 "DM_p": 0.0007
               },
               {
                 "model": "ECM",
-                "MAE": 1.0986,
-                "RMSE": 1.8336,
-                "MAPE_%": 0.7124,
-                "DirAcc_%": 70.4467,
-                "DirBase_%": 51.89,
-                "DirEdge_pp": 18.5567,
+                "MAE": 1.1015,
+                "RMSE": 1.8345,
+                "MAPE_%": 0.7149,
+                "DirAcc_%": 70.2055,
+                "DirBase_%": 51.7123,
+                "DirEdge_pp": 18.4932,
                 "Dir_p": 0.0,
-                "TheilU": 0.9083,
-                "N": 358,
-                "DM_stat": -1.4595,
-                "DM_p": 0.1453
+                "TheilU": 0.9086,
+                "N": 359,
+                "DM_stat": -1.459,
+                "DM_p": 0.1454
               },
               {
                 "model": "Ensemble_raw",
-                "MAE": 1.059,
-                "RMSE": 1.8299,
-                "MAPE_%": 0.687,
-                "DirAcc_%": 71.134,
-                "DirBase_%": 51.89,
-                "DirEdge_pp": 19.244,
+                "MAE": 1.0619,
+                "RMSE": 1.8307,
+                "MAPE_%": 0.6895,
+                "DirAcc_%": 71.2329,
+                "DirBase_%": 51.7123,
+                "DirEdge_pp": 19.5205,
                 "Dir_p": 0.0,
-                "TheilU": 0.9064,
-                "N": 358,
-                "DM_stat": -2.6048,
+                "TheilU": 0.9067,
+                "N": 359,
+                "DM_stat": -2.6051,
                 "DM_p": 0.0096
               },
               {
                 "model": "Ensemble",
-                "MAE": 1.0543,
-                "RMSE": 1.8043,
-                "MAPE_%": 0.6842,
-                "DirAcc_%": 69.7595,
-                "DirBase_%": 51.89,
-                "DirEdge_pp": 17.8694,
+                "MAE": 1.0574,
+                "RMSE": 1.8054,
+                "MAPE_%": 0.6868,
+                "DirAcc_%": 69.5205,
+                "DirBase_%": 51.7123,
+                "DirEdge_pp": 17.8082,
                 "Dir_p": 0.0,
-                "TheilU": 0.8937,
-                "N": 358,
-                "DM_stat": -1.8532,
-                "DM_p": 0.0647
+                "TheilU": 0.8942,
+                "N": 359,
+                "DM_stat": -1.8514,
+                "DM_p": 0.0649
               }
             ],
-            "coverage90": 0.899390243902439,
-            "coverage80": 0.7865853658536586,
+            "coverage90": 0.8966565349544073,
+            "coverage80": 0.78419452887538,
             "best_model": "Ensemble",
-            "ensemble_theilU": 0.8937347056764892,
-            "ensemble_diracc": 69.7594501718213,
-            "dir_base": 51.890034364261176,
-            "dir_edge_pp": 17.86941580756013,
-            "ensemble_dm_p": 0.06468018150420993,
-            "brier_skill": 0.25485261003647197,
+            "ensemble_theilU": 0.8941787191828812,
+            "ensemble_diracc": 69.52054794520548,
+            "dir_base": 51.71232876712328,
+            "dir_edge_pp": 17.808219178082197,
+            "ensemble_dm_p": 0.06493235958034371,
+            "brier_skill": 0.25461469789015656,
             "locked": {
               "from": "2025-11-30",
-              "ensemble_theilU": 0.9126971578255834,
-              "ensemble_dm_p": 0.17154283324414218,
-              "ensemble_diracc": 71.64179104477611,
-              "dir_base": 53.233830845771145,
-              "coverage90": 0.9221311475409836,
-              "n": 244
+              "ensemble_theilU": 0.913125145650554,
+              "ensemble_dm_p": 0.17209021176449169,
+              "ensemble_diracc": 71.28712871287128,
+              "dir_base": 53.46534653465347,
+              "coverage90": 0.9183673469387755,
+              "n": 245
             },
             "start": "2025-06-20"
           }
         },
         "5": {
           "label": "7 ngày",
-          "target_date": "2026-12-07",
+          "target_date": "2026-12-08",
           "has_edge": false,
-          "model_return_pct": -1.0812255394416967,
+          "model_return_pct": -0.9182745093736113,
           "pred_return_pct": 0.0,
-          "pred_price": 133.7,
-          "lo90": 128.23138884313164,
-          "hi90": 138.48343843732363,
-          "lo80": 129.01947284438043,
-          "hi80": 136.84901010620277,
+          "pred_price": 131.6,
+          "lo90": 126.25660154649246,
+          "hi90": 136.29238573604766,
+          "lo80": 127.01105575884148,
+          "hi80": 134.68703177881295,
           "p_up": 0.392,
           "p_down": 0.608,
           "weights": {
-            "Naive": 0.501599982095561,
-            "ECM": 0.49840001790443905
+            "Naive": 0.5052410440685369,
+            "ECM": 0.49475895593146324
           },
           "models": {
             "Naive": {
               "return_pct": 0.0,
-              "price": 133.7,
-              "corrected_price": 133.01518619196762
+              "price": 131.6,
+              "corrected_price": 130.93364640037203
             },
             "LinearRegression": {
-              "return_pct": -2.9596853402802745,
-              "price": 129.800886074301,
-              "corrected_price": 132.44921243908962
+              "return_pct": -1.6340405449078654,
+              "price": 129.4670765190459,
+              "corrected_price": 132.06981042372487
             },
             "XGBoost": {
-              "return_pct": -0.9646003134548664,
-              "price": 132.4165295128162,
-              "corrected_price": 131.7479533775683
+              "return_pct": -0.8994439616799355,
+              "price": 130.42163903878603,
+              "corrected_price": 129.7687906696661
             },
             "ECM": {
-              "return_pct": -1.2140001495488237,
-              "price": 132.08669438035508,
-              "corrected_price": 131.50865991536293
+              "return_pct": -0.8810529857757321,
+              "price": 130.4456270567432,
+              "corrected_price": 129.85141943722456
             }
           },
           "shap_top": [
@@ -1546,56 +1546,56 @@
               "feature": "cpi_yoy",
               "label": "CPI Mỹ (YoY)",
               "value": 4.080556369412025,
-              "contribution_pct": -0.47088381648063665,
+              "contribution_pct": -0.45029973983764643,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "spread_pct",
               "label": "Chênh lệch mua-bán SJC",
-              "value": 0.04637247569184734,
-              "contribution_pct": 0.2836984097957611,
+              "value": 0.047112462006078944,
+              "contribution_pct": 0.2542998194694519,
               "direction": "Tích cực (đẩy giá lên)"
             },
             {
               "feature": "xau_vol21",
               "label": "Biến động vàng thế giới 21 phiên",
-              "value": 0.02263538891214365,
-              "contribution_pct": -0.27164679765701294,
+              "value": 0.02187263355976449,
+              "contribution_pct": -0.253166526556015,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "premium_pct",
               "label": "Domestic Gold Premium (%)",
-              "value": 0.17875034568944503,
-              "contribution_pct": -0.2106595486402512,
+              "value": 0.16615635118716354,
+              "contribution_pct": -0.1883264034986496,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "xau_macd_hist",
               "label": "MACD histogram vàng thế giới",
-              "value": -0.004679054411135369,
-              "contribution_pct": 0.19503715634346008,
+              "value": -0.0028222979484363525,
+              "contribution_pct": 0.1850671023130417,
               "direction": "Tích cực (đẩy giá lên)"
-            },
-            {
-              "feature": "vix_chg_5d",
-              "label": "VIX thay đổi 5 phiên",
-              "value": -0.4912361132026941,
-              "contribution_pct": -0.11630792915821074,
-              "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "dom_ma20_50",
               "label": "MA20 so với MA50 (giá trong nước)",
-              "value": -0.02668547330027926,
-              "contribution_pct": -0.11337753385305405,
+              "value": -0.026885405065821377,
+              "contribution_pct": -0.12480153888463974,
+              "direction": "Tiêu cực (kéo giá xuống)"
+            },
+            {
+              "feature": "vix_chg_5d",
+              "label": "VIX thay đổi 5 phiên",
+              "value": -0.3236324262396173,
+              "contribution_pct": -0.11074226349592209,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "fed_funds_chg_63d",
               "label": "Lãi suất Fed thay đổi 3 tháng",
               "value": 0.25,
-              "contribution_pct": -0.08333577960729599,
+              "contribution_pct": -0.09229759126901627,
               "direction": "Tiêu cực (kéo giá xuống)"
             }
           ],
@@ -1603,198 +1603,198 @@
             {
               "feature": "cpi_yoy",
               "label": "CPI Mỹ (YoY)",
-              "mean_abs_shap": 0.39927932620048523
+              "mean_abs_shap": 0.3894442319869995
             },
             {
               "feature": "spread_pct",
               "label": "Chênh lệch mua-bán SJC",
-              "mean_abs_shap": 0.242716982960701
+              "mean_abs_shap": 0.23000648617744446
             },
             {
               "feature": "premium_pct",
               "label": "Domestic Gold Premium (%)",
-              "mean_abs_shap": 0.1740381419658661
+              "mean_abs_shap": 0.162642240524292
             },
             {
               "feature": "xau_vol21",
               "label": "Biến động vàng thế giới 21 phiên",
-              "mean_abs_shap": 0.15955933928489685
-            },
-            {
-              "feature": "xau_macd_hist",
-              "label": "MACD histogram vàng thế giới",
-              "mean_abs_shap": 0.1401834785938263
+              "mean_abs_shap": 0.1581522673368454
             },
             {
               "feature": "fed_funds_chg_63d",
               "label": "Lãi suất Fed thay đổi 3 tháng",
-              "mean_abs_shap": 0.13211534917354584
+              "mean_abs_shap": 0.139760360121727
+            },
+            {
+              "feature": "xau_macd_hist",
+              "label": "MACD histogram vàng thế giới",
+              "mean_abs_shap": 0.13136446475982666
             },
             {
               "feature": "dom_ma20_50",
               "label": "MA20 so với MA50 (giá trong nước)",
-              "mean_abs_shap": 0.10301359742879868
+              "mean_abs_shap": 0.1043599545955658
             },
             {
               "feature": "vix_chg_5d",
               "label": "VIX thay đổi 5 phiên",
-              "mean_abs_shap": 0.09768210351467133
+              "mean_abs_shap": 0.10115361213684082
             },
             {
               "feature": "premium_z60",
               "label": "Premium so với trung bình 60 phiên (z-score)",
-              "mean_abs_shap": 0.07089782506227493
-            },
-            {
-              "feature": "dxy_ret_5d",
-              "label": "DXY thay đổi 5 phiên",
-              "mean_abs_shap": 0.053451765328645706
-            },
-            {
-              "feature": "real_rate_10y",
-              "label": "Lãi suất thực 10Y",
-              "mean_abs_shap": 0.04977763816714287
-            },
-            {
-              "feature": "ret_63d",
-              "label": "Giá trong nước thay đổi 3 tháng",
-              "mean_abs_shap": 0.04663318768143654
+              "mean_abs_shap": 0.06730509549379349
             },
             {
               "feature": "dom_macd_hist",
               "label": "MACD histogram giá trong nước",
-              "mean_abs_shap": 0.042370930314064026
+              "mean_abs_shap": 0.05246458575129509
+            },
+            {
+              "feature": "dxy_ret_5d",
+              "label": "DXY thay đổi 5 phiên",
+              "mean_abs_shap": 0.04948132112622261
             },
             {
               "feature": "us10y",
               "label": "Lợi suất TPCP Mỹ 10 năm",
-              "mean_abs_shap": 0.04208754375576973
+              "mean_abs_shap": 0.04507081210613251
             },
             {
               "feature": "xau_ma50_gap",
               "label": "Vàng thế giới so với MA50",
-              "mean_abs_shap": 0.0419904962182045
+              "mean_abs_shap": 0.044570114463567734
+            },
+            {
+              "feature": "real_rate_10y",
+              "label": "Lãi suất thực 10Y",
+              "mean_abs_shap": 0.04390944167971611
+            },
+            {
+              "feature": "premium_chg_21d",
+              "label": "Premium thay đổi 1 tháng",
+              "mean_abs_shap": 0.04198652133345604
             }
           ],
           "backtest": {
             "table": [
               {
                 "model": "Naive",
-                "MAE": 3.0929,
-                "RMSE": 4.5432,
-                "MAPE_%": 2.0362,
+                "MAE": 3.0866,
+                "RMSE": 4.537,
+                "MAPE_%": 2.0323,
                 "DirAcc_%": NaN,
-                "DirBase_%": 51.1696,
+                "DirBase_%": 51.0204,
                 "DirEdge_pp": NaN,
                 "Dir_p": NaN,
                 "TheilU": 1.0,
-                "N": 350,
+                "N": 351,
                 "DM_stat": NaN,
                 "DM_p": NaN
               },
               {
                 "model": "LinearRegression",
-                "MAE": 6.9932,
-                "RMSE": 8.77,
-                "MAPE_%": 4.6233,
-                "DirAcc_%": 51.7544,
-                "DirBase_%": 51.1696,
-                "DirEdge_pp": 0.5848,
-                "Dir_p": 0.4357,
-                "TheilU": 1.9304,
-                "N": 350,
-                "DM_stat": 6.0398,
+                "MAE": 6.9818,
+                "RMSE": 8.759,
+                "MAPE_%": 4.6166,
+                "DirAcc_%": 51.895,
+                "DirBase_%": 51.0204,
+                "DirEdge_pp": 0.8746,
+                "Dir_p": 0.3937,
+                "TheilU": 1.9306,
+                "N": 351,
+                "DM_stat": 6.0407,
                 "DM_p": 0.0
               },
               {
                 "model": "XGBoost",
-                "MAE": 3.2665,
-                "RMSE": 4.7042,
-                "MAPE_%": 2.1385,
-                "DirAcc_%": 60.8187,
-                "DirBase_%": 51.1696,
-                "DirEdge_pp": 9.6491,
+                "MAE": 3.26,
+                "RMSE": 4.6978,
+                "MAPE_%": 2.1345,
+                "DirAcc_%": 60.6414,
+                "DirBase_%": 51.0204,
+                "DirEdge_pp": 9.621,
                 "Dir_p": 0.0002,
                 "TheilU": 1.0354,
-                "N": 350,
-                "DM_stat": 1.0788,
-                "DM_p": 0.2814
+                "N": 351,
+                "DM_stat": 1.0792,
+                "DM_p": 0.2812
               },
               {
                 "model": "ECM",
-                "MAE": 3.2315,
-                "RMSE": 4.6813,
-                "MAPE_%": 2.1165,
-                "DirAcc_%": 57.6023,
-                "DirBase_%": 51.1696,
-                "DirEdge_pp": 6.4327,
-                "Dir_p": 0.0099,
-                "TheilU": 1.0304,
-                "N": 350,
-                "DM_stat": 0.6195,
-                "DM_p": 0.536
+                "MAE": 3.2296,
+                "RMSE": 4.6766,
+                "MAPE_%": 2.116,
+                "DirAcc_%": 57.4344,
+                "DirBase_%": 51.0204,
+                "DirEdge_pp": 6.414,
+                "Dir_p": 0.01,
+                "TheilU": 1.0308,
+                "N": 351,
+                "DM_stat": 0.6276,
+                "DM_p": 0.5307
               },
               {
                 "model": "Ensemble_raw",
-                "MAE": 3.5502,
-                "RMSE": 4.9794,
-                "MAPE_%": 2.3252,
-                "DirAcc_%": 58.1871,
-                "DirBase_%": 51.1696,
-                "DirEdge_pp": 7.0175,
-                "Dir_p": 0.0054,
-                "TheilU": 1.096,
-                "N": 350,
-                "DM_stat": 2.003,
-                "DM_p": 0.046
+                "MAE": 3.5411,
+                "RMSE": 4.9723,
+                "MAPE_%": 2.3194,
+                "DirAcc_%": 58.309,
+                "DirBase_%": 51.0204,
+                "DirEdge_pp": 7.2886,
+                "Dir_p": 0.004,
+                "TheilU": 1.0959,
+                "N": 351,
+                "DM_stat": 2.002,
+                "DM_p": 0.0461
               },
               {
                 "model": "Ensemble",
-                "MAE": 3.0542,
-                "RMSE": 4.4619,
-                "MAPE_%": 2.0056,
-                "DirAcc_%": 61.4035,
-                "DirBase_%": 51.1696,
-                "DirEdge_pp": 10.2339,
+                "MAE": 3.0486,
+                "RMSE": 4.456,
+                "MAPE_%": 2.0022,
+                "DirAcc_%": 61.2245,
+                "DirBase_%": 51.0204,
+                "DirEdge_pp": 10.2041,
                 "Dir_p": 0.0001,
                 "TheilU": 0.9821,
-                "N": 350,
-                "DM_stat": -0.491,
-                "DM_p": 0.6237
+                "N": 351,
+                "DM_stat": -0.4903,
+                "DM_p": 0.6242
               }
             ],
-            "coverage90": 0.8955696202531646,
-            "coverage80": 0.7879746835443038,
+            "coverage90": 0.8958990536277602,
+            "coverage80": 0.7886435331230284,
             "best_model": "Ensemble",
-            "ensemble_theilU": 0.9821067118747844,
-            "ensemble_diracc": 61.40350877192983,
-            "dir_base": 51.16959064327485,
-            "dir_edge_pp": 10.233918128654974,
-            "ensemble_dm_p": 0.623716205739043,
-            "brier_skill": 0.05186186305783025,
+            "ensemble_theilU": 0.9821360618543482,
+            "ensemble_diracc": 61.224489795918366,
+            "dir_base": 51.02040816326531,
+            "dir_edge_pp": 10.204081632653061,
+            "ensemble_dm_p": 0.6242360144369314,
+            "brier_skill": 0.052699010973570326,
             "locked": {
               "from": "2025-11-30",
-              "ensemble_theilU": 1.000625674433719,
-              "ensemble_dm_p": 0.9878871969838765,
-              "ensemble_diracc": 56.086956521739125,
-              "dir_base": 59.130434782608695,
-              "coverage90": 0.9279661016949152,
-              "n": 236
+              "ensemble_theilU": 1.0006584106295924,
+              "ensemble_dm_p": 0.9872505074905191,
+              "ensemble_diracc": 55.84415584415584,
+              "dir_base": 59.307359307359306,
+              "coverage90": 0.9282700421940928,
+              "n": 237
             },
             "start": "2025-06-20"
           }
         },
         "21": {
           "label": "30 ngày",
-          "target_date": "2026-12-29",
+          "target_date": "2026-12-30",
           "has_edge": false,
-          "model_return_pct": -1.5212714995725523,
+          "model_return_pct": -1.574836577589871,
           "pred_return_pct": 0.0,
-          "pred_price": 133.7,
-          "lo90": 118.67154815033254,
-          "hi90": 146.86394710733583,
-          "lo80": 119.4215042920598,
-          "hi80": 145.31382983050565,
+          "pred_price": 131.6,
+          "lo90": 116.84852187505717,
+          "hi90": 144.5235546338368,
+          "lo80": 117.59878184492862,
+          "hi80": 142.98386024674542,
           "p_up": 0.312,
           "p_down": 0.688,
           "weights": {
@@ -1803,80 +1803,80 @@
           "models": {
             "Naive": {
               "return_pct": 0.0,
-              "price": 133.7,
-              "corrected_price": 131.68145272592508
+              "price": 131.6,
+              "corrected_price": 129.5437488590098
             },
             "LinearRegression": {
-              "return_pct": -11.373819596461148,
-              "price": 119.3261246734146,
-              "corrected_price": 116.78624365814761
+              "return_pct": -8.595030965351722,
+              "price": 120.7614013553616,
+              "corrected_price": 118.16360460185052
             },
             "XGBoost": {
-              "return_pct": -2.668309770524502,
-              "price": 130.17964568416215,
-              "corrected_price": 126.7870032508108
+              "return_pct": -2.9637012630701065,
+              "price": 127.75699797598661,
+              "corrected_price": 124.36212827010358
             },
             "ECM": {
-              "return_pct": -3.6399741785649073,
-              "price": 128.92086188142744,
-              "corrected_price": 127.48556647653254
+              "return_pct": -2.130459710992921,
+              "price": 128.82596974246863,
+              "corrected_price": 127.4122607518986
             }
           },
           "shap_top": [
             {
               "feature": "xau_vol21",
               "label": "Biến động vàng thế giới 21 phiên",
-              "value": 0.02263538891214365,
-              "contribution_pct": -1.1053110361099243,
+              "value": 0.02187263355976449,
+              "contribution_pct": -1.0943412780761719,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "premium_pct",
               "label": "Domestic Gold Premium (%)",
-              "value": 0.17875034568944503,
-              "contribution_pct": -0.5887917280197144,
+              "value": 0.16615635118716354,
+              "contribution_pct": -0.633380115032196,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "dom_ma20_50",
               "label": "MA20 so với MA50 (giá trong nước)",
-              "value": -0.02668547330027926,
-              "contribution_pct": -0.4282280504703522,
-              "direction": "Tiêu cực (kéo giá xuống)"
-            },
-            {
-              "feature": "xau_ret_63d",
-              "label": "XAU/USD thay đổi 3 tháng",
-              "value": -0.20717777087681633,
-              "contribution_pct": -0.3246552348136902,
+              "value": -0.026885405065821377,
+              "contribution_pct": -0.4103592932224274,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "xau_ret_21d",
               "label": "XAU/USD thay đổi 1 tháng",
-              "value": -0.10133364500965314,
-              "contribution_pct": -0.3062618672847748,
+              "value": -0.07435854227141725,
+              "contribution_pct": -0.33705824613571167,
+              "direction": "Tiêu cực (kéo giá xuống)"
+            },
+            {
+              "feature": "xau_ret_63d",
+              "label": "XAU/USD thay đổi 3 tháng",
+              "value": -0.19445010724877143,
+              "contribution_pct": -0.33058297634124756,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "dom_ma50_gap",
               "label": "Giá trong nước so với MA50",
-              "value": -0.04755798712030557,
-              "contribution_pct": -0.25439900159835815,
+              "value": -0.06051000885233726,
+              "contribution_pct": -0.28649961948394775,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
-              "feature": "us10y",
-              "label": "Lợi suất TPCP Mỹ 10 năm",
-              "value": 4.922999858856201,
-              "contribution_pct": -0.22579818964004517,
+              "feature": "gold_silver_ratio",
+              "label": "Tỷ lệ vàng/bạc",
+              "value": 83.95963694630258,
+              "contribution_pct": -0.2682848870754242,
               "direction": "Tiêu cực (kéo giá xuống)"
             },
             {
               "feature": "ret_63d",
               "label": "Giá trong nước thay đổi 3 tháng",
-              "value": -0.10633236935821166,
-              "contribution_pct": -0.21084395051002505,
+              "value": -0.12216383457489233,
+              "contribution_pct": -0.2534318268299103,
               "direction": "Tiêu cực (kéo giá xuống)"
             }
           ],
@@ -1884,183 +1884,183 @@
             {
               "feature": "xau_vol21",
               "label": "Biến động vàng thế giới 21 phiên",
-              "mean_abs_shap": 1.0940346717834473
+              "mean_abs_shap": 1.0850449800491333
             },
             {
               "feature": "gold_silver_ratio",
               "label": "Tỷ lệ vàng/bạc",
-              "mean_abs_shap": 1.0904815196990967
+              "mean_abs_shap": 1.0716968774795532
             },
             {
               "feature": "premium_pct",
               "label": "Domestic Gold Premium (%)",
-              "mean_abs_shap": 0.45662882924079895
+              "mean_abs_shap": 0.5035120248794556
             },
             {
               "feature": "dom_ma20_50",
               "label": "MA20 so với MA50 (giá trong nước)",
-              "mean_abs_shap": 0.4129306375980377
+              "mean_abs_shap": 0.39416664838790894
             },
             {
               "feature": "xau_ret_63d",
               "label": "XAU/USD thay đổi 3 tháng",
-              "mean_abs_shap": 0.3320823013782501
+              "mean_abs_shap": 0.34093213081359863
             },
             {
               "feature": "xau_ret_21d",
               "label": "XAU/USD thay đổi 1 tháng",
-              "mean_abs_shap": 0.273048996925354
+              "mean_abs_shap": 0.29798704385757446
             },
             {
               "feature": "dom_ma50_gap",
               "label": "Giá trong nước so với MA50",
-              "mean_abs_shap": 0.251036137342453
+              "mean_abs_shap": 0.283144474029541
             },
             {
               "feature": "us10y",
               "label": "Lợi suất TPCP Mỹ 10 năm",
-              "mean_abs_shap": 0.23080720007419586
-            },
-            {
-              "feature": "xau_bb_pctb",
-              "label": "Vị trí trong dải Bollinger (vàng thế giới)",
-              "mean_abs_shap": 0.1983528882265091
-            },
-            {
-              "feature": "fed_funds_chg_63d",
-              "label": "Lãi suất Fed thay đổi 3 tháng",
-              "mean_abs_shap": 0.18592309951782227
-            },
-            {
-              "feature": "ret_63d",
-              "label": "Giá trong nước thay đổi 3 tháng",
-              "mean_abs_shap": 0.18307821452617645
+              "mean_abs_shap": 0.2544856369495392
             },
             {
               "feature": "xau_rsi14",
               "label": "RSI(14) vàng thế giới",
-              "mean_abs_shap": 0.1803179532289505
+              "mean_abs_shap": 0.22151769697666168
             },
             {
-              "feature": "xau_ma20_gap",
-              "label": "Vàng thế giới so với MA20",
-              "mean_abs_shap": 0.04756030812859535
+              "feature": "ret_63d",
+              "label": "Giá trong nước thay đổi 3 tháng",
+              "mean_abs_shap": 0.21820864081382751
             },
             {
-              "feature": "real_rate_10y",
-              "label": "Lãi suất thực 10Y",
-              "mean_abs_shap": 0.04621657729148865
+              "feature": "fed_funds_chg_63d",
+              "label": "Lãi suất Fed thay đổi 3 tháng",
+              "mean_abs_shap": 0.16824090480804443
+            },
+            {
+              "feature": "xau_bb_pctb",
+              "label": "Vị trí trong dải Bollinger (vàng thế giới)",
+              "mean_abs_shap": 0.15354961156845093
+            },
+            {
+              "feature": "vix_chg_5d",
+              "label": "VIX thay đổi 5 phiên",
+              "mean_abs_shap": 0.06031695008277893
             },
             {
               "feature": "gold_volume_z",
               "label": "Khối lượng giao dịch vàng (z-score)",
-              "mean_abs_shap": 0.0439864881336689
+              "mean_abs_shap": 0.04198284447193146
+            },
+            {
+              "feature": "dom_bb_pctb",
+              "label": "Vị trí trong dải Bollinger (giá trong nước)",
+              "mean_abs_shap": 0.04097919166088104
             }
           ],
           "backtest": {
             "table": [
               {
                 "model": "Naive",
-                "MAE": 7.794,
-                "RMSE": 9.7745,
-                "MAPE_%": 5.1097,
+                "MAE": 7.7958,
+                "RMSE": 9.7706,
+                "MAPE_%": 5.1135,
                 "DirAcc_%": NaN,
-                "DirBase_%": 55.2553,
+                "DirBase_%": 55.0898,
                 "DirEdge_pp": NaN,
                 "Dir_p": NaN,
                 "TheilU": 1.0,
-                "N": 334,
+                "N": 335,
                 "DM_stat": NaN,
                 "DM_p": NaN
               },
               {
                 "model": "LinearRegression",
-                "MAE": 16.7767,
-                "RMSE": 21.0295,
-                "MAPE_%": 10.9358,
-                "DirAcc_%": 50.1502,
-                "DirBase_%": 55.2553,
-                "DirEdge_pp": -5.1051,
-                "Dir_p": 0.9729,
-                "TheilU": 2.1515,
-                "N": 334,
-                "DM_stat": 2.7597,
+                "MAE": 16.7495,
+                "RMSE": 21.0023,
+                "MAPE_%": 10.9206,
+                "DirAcc_%": 50.2994,
+                "DirBase_%": 55.0898,
+                "DirEdge_pp": -4.7904,
+                "Dir_p": 0.965,
+                "TheilU": 2.1495,
+                "N": 335,
+                "DM_stat": 2.7578,
                 "DM_p": 0.0061
               },
               {
                 "model": "XGBoost",
-                "MAE": 8.3536,
-                "RMSE": 10.516,
-                "MAPE_%": 5.4848,
-                "DirAcc_%": 55.2553,
-                "DirBase_%": 55.2553,
+                "MAE": 8.363,
+                "RMSE": 10.519,
+                "MAPE_%": 5.4945,
+                "DirAcc_%": 55.0898,
+                "DirBase_%": 55.0898,
                 "DirEdge_pp": 0.0,
                 "Dir_p": 0.5227,
-                "TheilU": 1.0759,
-                "N": 334,
-                "DM_stat": 0.6283,
-                "DM_p": 0.5303
+                "TheilU": 1.0766,
+                "N": 335,
+                "DM_stat": 0.6359,
+                "DM_p": 0.5253
               },
               {
                 "model": "ECM",
-                "MAE": 7.8713,
-                "RMSE": 10.7715,
-                "MAPE_%": 5.1869,
-                "DirAcc_%": 71.4715,
-                "DirBase_%": 55.2553,
-                "DirEdge_pp": 16.2162,
+                "MAE": 7.8529,
+                "RMSE": 10.7558,
+                "MAPE_%": 5.1753,
+                "DirAcc_%": 71.5569,
+                "DirBase_%": 55.0898,
+                "DirEdge_pp": 16.4671,
                 "Dir_p": 0.0,
-                "TheilU": 1.102,
-                "N": 334,
-                "DM_stat": 0.4918,
-                "DM_p": 0.6232
+                "TheilU": 1.1008,
+                "N": 335,
+                "DM_stat": 0.4869,
+                "DM_p": 0.6267
               },
               {
                 "model": "Ensemble_raw",
-                "MAE": 9.3516,
-                "RMSE": 11.7047,
-                "MAPE_%": 6.1177,
-                "DirAcc_%": 56.7568,
-                "DirBase_%": 55.2553,
-                "DirEdge_pp": 1.5015,
-                "Dir_p": 0.3105,
-                "TheilU": 1.1975,
-                "N": 334,
-                "DM_stat": 1.1469,
-                "DM_p": 0.2522
+                "MAE": 9.3454,
+                "RMSE": 11.694,
+                "MAPE_%": 6.116,
+                "DirAcc_%": 56.8862,
+                "DirBase_%": 55.0898,
+                "DirEdge_pp": 1.7964,
+                "Dir_p": 0.273,
+                "TheilU": 1.1968,
+                "N": 335,
+                "DM_stat": 1.1455,
+                "DM_p": 0.2528
               },
               {
                 "model": "Ensemble",
-                "MAE": 7.8596,
-                "RMSE": 9.9495,
-                "MAPE_%": 5.1636,
-                "DirAcc_%": 63.6637,
-                "DirBase_%": 55.2553,
-                "DirEdge_pp": 8.4084,
-                "Dir_p": 0.0011,
-                "TheilU": 1.0179,
-                "N": 334,
-                "DM_stat": 0.1898,
-                "DM_p": 0.8496
+                "MAE": 7.8578,
+                "RMSE": 9.9425,
+                "MAPE_%": 5.1646,
+                "DirAcc_%": 63.7725,
+                "DirBase_%": 55.0898,
+                "DirEdge_pp": 8.6826,
+                "Dir_p": 0.0008,
+                "TheilU": 1.0176,
+                "N": 335,
+                "DM_stat": 0.1869,
+                "DM_p": 0.8519
               }
             ],
-            "coverage90": 0.8767605633802817,
-            "coverage80": 0.7676056338028169,
+            "coverage90": 0.8771929824561403,
+            "coverage80": 0.7684210526315789,
             "best_model": "Naive",
-            "ensemble_theilU": 1.0179086241471385,
-            "ensemble_diracc": 63.66366366366366,
-            "dir_base": 55.25525525525525,
-            "dir_edge_pp": 8.408408408408407,
-            "ensemble_dm_p": 0.8495502655005918,
-            "brier_skill": 0.20320070020249692,
+            "ensemble_theilU": 1.0175905481294012,
+            "ensemble_diracc": 63.772455089820355,
+            "dir_base": 55.08982035928144,
+            "dir_edge_pp": 8.682634730538918,
+            "ensemble_dm_p": 0.8518797756573407,
+            "brier_skill": 0.20497309502643313,
             "locked": {
               "from": "2025-11-30",
-              "ensemble_theilU": 1.070605979875901,
-              "ensemble_dm_p": 0.5606469238179498,
-              "ensemble_diracc": 56.16438356164384,
-              "dir_base": 66.21004566210046,
-              "coverage90": 0.9045454545454545,
-              "n": 220
+              "ensemble_theilU": 1.0700357727022847,
+              "ensemble_dm_p": 0.5627042615191631,
+              "ensemble_diracc": 56.36363636363636,
+              "dir_base": 66.36363636363637,
+              "coverage90": 0.9049773755656109,
+              "n": 221
             },
             "start": "2025-06-20"
           }
@@ -2070,49 +2070,49 @@
         "63": {
           "label": "3 tháng",
           "h": 63,
-          "target_date": "2027-02-25",
-          "price_now": 133.7,
-          "lo": 104.05836256865865,
-          "hi": 171.78523242863307,
-          "lo_pct": -22.17025985889405,
-          "hi_pct": 28.4855889518572,
+          "target_date": "2027-02-26",
+          "price_now": 131.6,
+          "lo": 102.30870611592194,
+          "hi": 169.2774804558375,
+          "lo_pct": -22.257822100363267,
+          "hi_pct": 28.630304297748864,
           "level": 0.8,
-          "coverage": 0.8763440860215054,
-          "coverage_locked": 0.9526315789473684,
-          "n_eval": 372,
-          "n_locked": 190,
-          "hist_up_share": 0.6102150537634409,
+          "coverage": 0.8766756032171582,
+          "coverage_locked": 0.9528795811518325,
+          "n_eval": 373,
+          "n_locked": 191,
+          "hist_up_share": 0.6085790884718498,
           "hist_up_by_year": {
             "2025": 0.9951219512195122,
-            "2026": 0.1377245508982036
+            "2026": 0.13690476190476192
           }
         },
         "105": {
           "label": "5 tháng",
           "h": 105,
-          "target_date": "2027-04-26",
-          "price_now": 133.7,
-          "lo": 92.90313000492303,
-          "hi": 192.41213938704485,
-          "lo_pct": -30.51373971209945,
-          "hi_pct": 43.91334284745314,
+          "target_date": "2027-04-27",
+          "price_now": 131.6,
+          "lo": 91.28297971126595,
+          "hi": 189.72386807244615,
+          "lo_pct": -30.63603365405323,
+          "hi_pct": 44.16707300337854,
           "level": 0.8,
-          "coverage": 0.9965277777777778,
+          "coverage": 0.9965397923875432,
           "coverage_locked": 1.0,
-          "n_eval": 288,
-          "n_locked": 148,
-          "hist_up_share": 0.5798611111111112,
+          "n_eval": 289,
+          "n_locked": 149,
+          "hist_up_share": 0.5778546712802768,
           "hist_up_by_year": {
             "2025": 1.0,
-            "2026": 0.032
+            "2026": 0.031746031746031744
           }
         }
       }
     }
   },
   "live_track_record": {
-    "n_scored": 76,
-    "ensemble_mape_%": 0.8135853575088872
+    "n_scored": 102,
+    "ensemble_mape_%": 0.7733033550201912
   },
-  "runtime_sec": 369.8
+  "runtime_sec": 538.3
 }
