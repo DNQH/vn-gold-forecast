@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T19:00:18",
+ "generated_at": "2026-12-11T19:00:18",
  "ctx": {
-  "day": "2026-12-04",
-  "prev_day": "2026-12-03",
-  "next_day": "2026-12-07",
+  "day": "2026-12-11",
+  "prev_day": "2026-12-10",
+  "next_day": "2026-12-14",
   "catchup": false,
   "test": false,
   "notes": [],
@@ -12,131 +12,129 @@
    {
     "key": "sjc_sell",
     "name": "SJC miếng",
-    "sell": 135.5,
-    "buy": 131.5,
-    "prev": 136.0,
+    "sell": 135.3,
+    "buy": 131.3,
+    "prev": 136.5,
     "stale": false,
     "morning": {
-     "said": 1,
+     "said": -1,
      "actual": -1
     },
     "prelim": {
      "label": "Khó đoán",
      "has_edge": false,
      "unverified": false,
-     "lo": 133.976,
-     "hi": 137.194,
+     "lo": 133.779,
+     "hi": 137.025,
      "hit": null
     }
    },
    {
     "key": "ring_sell",
     "name": "Nhẫn 9999 PNJ",
-    "sell": 131.5,
-    "buy": 125.5,
-    "prev": 132.0,
+    "sell": 132.0,
+    "buy": 127.0,
+    "prev": 133.0,
     "stale": false,
     "morning": {
-     "said": 1,
+     "said": -1,
      "actual": -1
     },
     "prelim": {
      "label": "Khó đoán",
      "has_edge": false,
      "unverified": false,
-     "lo": 129.723,
-     "hi": 133.386,
+     "lo": 130.217,
+     "hi": 133.893,
      "hit": null
     }
    }
   ]
  },
  "detail": {
-  "now": "2026-12-04 19:00",
+  "now": "2026-12-11 19:00",
   "targets": {
    "sjc_sell": {
-    "p_up": 0.28,
-    "bucket": "strong_down",
-    "ensemble_pct": -0.3156641101420949,
-    "pred_price": 135.07294950793312,
-    "lo80": 133.55408491078833,
-    "hi80": 136.76164521876532,
+    "p_up": 0.444,
+    "bucket": "lean_down",
+    "ensemble_pct": 0.004071488706782224,
+    "pred_price": 135.30550883636536,
+    "lo80": 133.78402916246407,
+    "hi80": 137.03019049438498,
     "shown": {
      "label": "Khó đoán",
      "has_edge": false,
      "unverified": false,
-     "lo": 133.976,
-     "hi": 137.194,
+     "lo": 133.779,
+     "hi": 137.025,
      "hit": null
     },
     "state": "evening",
     "eval_has_edge": false,
     "morning_has_edge": true,
     "weights": {
-     "Naive": 0.2355806360326076,
-     "LinearRegression": 0.08964716196498433,
-     "ARIMA": 0.28518186828638054,
-     "RandomForest": 0.16839905007950054,
-     "XGBoost": 0.22119128363652696
+     "Naive": 0.3271374725173004,
+     "ARIMA": 0.30033653061478943,
+     "RandomForest": 0.17561681295159082,
+     "XGBoost": 0.19690918391631923
     },
-    "why_no_direction": "chưa vượt Naive (TheilU 0.979, DM p 0.366)"
+    "why_no_direction": "chưa vượt Naive (TheilU 0.980, DM p 0.383)"
    },
    "ring_sell": {
-    "p_up": 0.264,
-    "bucket": "strong_down",
-    "ensemble_pct": -0.35143300403397143,
-    "pred_price": 131.038676695667,
-    "lo80": 129.26830107067354,
-    "hi80": 132.91788993052606,
+    "p_up": 0.416,
+    "bucket": "lean_down",
+    "ensemble_pct": 0.0,
+    "pred_price": 132.0,
+    "lo80": 130.21663658095486,
+    "hi80": 133.89299948119515,
     "shown": {
      "label": "Khó đoán",
      "has_edge": false,
      "unverified": false,
-     "lo": 129.723,
-     "hi": 133.386,
+     "lo": 130.217,
+     "hi": 133.893,
      "hit": null
     },
     "state": "evening",
     "eval_has_edge": false,
     "morning_has_edge": true,
     "weights": {
-     "Naive": 0.7048511508233984,
-     "XGBoost": 0.29514884917660156
+     "Naive": 1.0
     },
-    "why_no_direction": "chưa vượt Naive (TheilU 1.018, DM p 0.544); giai đoạn khoá TheilU 1.025 >= 1"
+    "why_no_direction": "chưa vượt Naive (TheilU 1.019, DM p 0.529); giai đoạn khoá TheilU 1.025 >= 1"
    }
   },
   "world": {
    "xau_usd": {
-    "value": 3678.300048828125,
-    "bar_utc": "2026-12-04 11:00"
+    "value": 3760.89990234375,
+    "bar_utc": "2026-12-11 11:00"
    },
    "dxy": {
-    "value": 105.18299865722656,
-    "bar_utc": "2026-12-04 11:00"
+    "value": 105.1500015258789,
+    "bar_utc": "2026-12-11 11:00"
    },
    "us10y": {
-    "value": 5.075999736785889,
-    "bar_utc": "2026-12-03 19:20"
+    "value": 4.928999900817871,
+    "bar_utc": "2026-12-10 19:20"
    },
    "usd_vnd": {
-    "value": 26289.0,
-    "bar_utc": "2026-12-04 04:00"
+    "value": 25977.0,
+    "bar_utc": "2026-12-11 03:00"
    },
    "silver_usd": {
-    "value": 43.82500076293945,
-    "bar_utc": "2026-12-04 11:00"
+    "value": 44.45500183105469,
+    "bar_utc": "2026-12-11 11:00"
    },
    "vix": {
-    "value": 20.040000915527344,
-    "bar_utc": "2026-12-04 11:00"
+    "value": 25.360000610351562,
+    "bar_utc": "2026-12-11 11:00"
    }
   }
  },
  "message": {
-  "title": "Giá vàng tối Thứ Sáu 04/12",
-  "body": "Giá hôm nay (triệu đồng/lượng, so với hôm qua):\n• SJC miếng: bán 135,5 – mua 131,5 (▼ 0,5 · -0,4%)\n• Nhẫn 9999 PNJ: bán 131,5 – mua 125,5 (▼ 0,5 · -0,4%)\nSáng nay đoán: SJC tăng → sai · Nhẫn tăng → sai\nDự báo sơ bộ cho Thứ Hai 07/12:\n• SJC: Khó đoán, khoảng 134,0 – 137,2\n• Nhẫn: Khó đoán, khoảng 129,7 – 133,4\nKhó đoán: buổi tối chưa có giá Mỹ đêm nay, phần mềm chưa đoán tăng/giảm tốt hơn việc coi như giá giữ nguyên.\nĐây là bản sơ bộ. Bản chính thức cập nhật lúc 7h sáng trên ứng dụng.",
-  "short": "SJC 135,5 (▼0,5) · Nhẫn 131,5 (▼0,5). Sơ bộ Thứ Hai 07/12: SJC khó đoán, Nhẫn khó đoán. Chính thức: 7h sáng."
+  "title": "Giá vàng tối Thứ Sáu 11/12",
+  "body": "Giá hôm nay (triệu đồng/lượng, so với hôm qua):\n• SJC miếng: bán 135,3 – mua 131,3 (▼ 1,2 · -0,9%)\n• Nhẫn 9999 PNJ: bán 132,0 – mua 127,0 (▼ 1,0 · -0,8%)\nSáng nay đoán: SJC giảm → đúng · Nhẫn giảm → đúng\nDự báo sơ bộ cho Thứ Hai 14/12:\n• SJC: Khó đoán, khoảng 133,8 – 137,0\n• Nhẫn: Khó đoán, khoảng 130,2 – 133,9\nKhó đoán: buổi tối chưa có giá Mỹ đêm nay, phần mềm chưa đoán tăng/giảm tốt hơn việc coi như giá giữ nguyên.\nĐây là bản sơ bộ. Bản chính thức cập nhật lúc 7h sáng trên ứng dụng.",
+  "short": "SJC 135,3 (▼1,2) · Nhẫn 132,0 (▼1,0). Sơ bộ Thứ Hai 14/12: SJC khó đoán, Nhẫn khó đoán. Chính thức: 7h sáng."
  },
  "sent": {
   "ntfy": [
