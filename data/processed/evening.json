@@ -1,140 +1,57 @@
 {
- "generated_at": "2026-12-11T19:00:18",
+ "generated_at": "2026-12-25T19:00:34",
  "ctx": {
-  "day": "2026-12-11",
-  "prev_day": "2026-12-10",
-  "next_day": "2026-12-14",
+  "day": "2026-12-25",
+  "prev_day": "2026-12-24",
+  "next_day": "2026-12-28",
   "catchup": false,
   "test": false,
   "notes": [],
-  "prelim_reason": null,
+  "prelim_reason": "chưa lấy được giá vàng thế giới mới",
   "items": [
    {
     "key": "sjc_sell",
     "name": "SJC miếng",
-    "sell": 135.3,
-    "buy": 131.3,
-    "prev": 136.5,
+    "sell": 135.5,
+    "buy": 131.5,
+    "prev": 135.5,
     "stale": false,
     "morning": {
-     "said": -1,
-     "actual": -1
+     "said": 0,
+     "actual": 0
     },
-    "prelim": {
-     "label": "Khó đoán",
-     "has_edge": false,
-     "unverified": false,
-     "lo": 133.779,
-     "hi": 137.025,
-     "hit": null
-    }
+    "prelim": null
    },
    {
     "key": "ring_sell",
     "name": "Nhẫn 9999 PNJ",
-    "sell": 132.0,
-    "buy": 127.0,
-    "prev": 133.0,
+    "sell": 130.5,
+    "buy": 126.0,
+    "prev": 130.5,
     "stale": false,
     "morning": {
      "said": -1,
-     "actual": -1
+     "actual": 0
     },
-    "prelim": {
-     "label": "Khó đoán",
-     "has_edge": false,
-     "unverified": false,
-     "lo": 130.217,
-     "hi": 133.893,
-     "hit": null
-    }
+    "prelim": null
    }
   ]
  },
  "detail": {
-  "now": "2026-12-11 19:00",
-  "targets": {
-   "sjc_sell": {
-    "p_up": 0.444,
-    "bucket": "lean_down",
-    "ensemble_pct": 0.004071488706782224,
-    "pred_price": 135.30550883636536,
-    "lo80": 133.78402916246407,
-    "hi80": 137.03019049438498,
-    "shown": {
-     "label": "Khó đoán",
-     "has_edge": false,
-     "unverified": false,
-     "lo": 133.779,
-     "hi": 137.025,
-     "hit": null
-    },
-    "state": "evening",
-    "eval_has_edge": false,
-    "morning_has_edge": true,
-    "weights": {
-     "Naive": 0.3271374725173004,
-     "ARIMA": 0.30033653061478943,
-     "RandomForest": 0.17561681295159082,
-     "XGBoost": 0.19690918391631923
-    },
-    "why_no_direction": "chưa vượt Naive (TheilU 0.980, DM p 0.383)"
-   },
-   "ring_sell": {
-    "p_up": 0.416,
-    "bucket": "lean_down",
-    "ensemble_pct": 0.0,
-    "pred_price": 132.0,
-    "lo80": 130.21663658095486,
-    "hi80": 133.89299948119515,
-    "shown": {
-     "label": "Khó đoán",
-     "has_edge": false,
-     "unverified": false,
-     "lo": 130.217,
-     "hi": 133.893,
-     "hit": null
-    },
-    "state": "evening",
-    "eval_has_edge": false,
-    "morning_has_edge": true,
-    "weights": {
-     "Naive": 1.0
-    },
-    "why_no_direction": "chưa vượt Naive (TheilU 1.019, DM p 0.529); giai đoạn khoá TheilU 1.025 >= 1"
-   }
-  },
+  "now": "2026-12-25 19:00",
+  "targets": {},
   "world": {
-   "xau_usd": {
-    "value": 3760.89990234375,
-    "bar_utc": "2026-12-11 11:00"
-   },
-   "dxy": {
-    "value": 105.1500015258789,
-    "bar_utc": "2026-12-11 11:00"
-   },
-   "us10y": {
-    "value": 4.928999900817871,
-    "bar_utc": "2026-12-10 19:20"
-   },
-   "usd_vnd": {
-    "value": 25977.0,
-    "bar_utc": "2026-12-11 03:00"
-   },
-   "silver_usd": {
-    "value": 44.45500183105469,
-    "bar_utc": "2026-12-11 11:00"
-   },
-   "vix": {
-    "value": 25.360000610351562,
-    "bar_utc": "2026-12-11 11:00"
-   }
+   "xau_usd": "2026-12-24 17:30:00",
+   "dxy": "2026-12-24 17:30:00",
+   "us10y": "2026-12-24 18:30:00",
+   "silver_usd": "2026-12-24 17:30:00",
+   "vix": "2026-12-24 18:00:00"
   }
  },
  "message": {
-  "title": "Giá vàng tối Thứ Sáu 11/12",
-  "body": "Giá hôm nay (triệu đồng/lượng, so với hôm qua):\n• SJC miếng: bán 135,3 – mua 131,3 (▼ 1,2 · -0,9%)\n• Nhẫn 9999 PNJ: bán 132,0 – mua 127,0 (▼ 1,0 · -0,8%)\nSáng nay đoán: SJC giảm → đúng · Nhẫn giảm → đúng\nDự báo sơ bộ cho Thứ Hai 14/12:\n• SJC: Khó đoán, khoảng 133,8 – 137,0\n• Nhẫn: Khó đoán, khoảng 130,2 – 133,9\nKhó đoán: buổi tối chưa có giá Mỹ đêm nay, phần mềm chưa đoán tăng/giảm tốt hơn việc coi như giá giữ nguyên.\nĐây là bản sơ bộ. Bản chính thức cập nhật lúc 7h sáng trên ứng dụng.",
-  "short": "SJC 135,3 (▼1,2) · Nhẫn 132,0 (▼1,0). Sơ bộ Thứ Hai 14/12: SJC khó đoán, Nhẫn khó đoán. Chính thức: 7h sáng."
+  "title": "Giá vàng tối Thứ Sáu 25/12",
+  "body": "Giá hôm nay (triệu đồng/lượng, so với hôm qua):\n• SJC miếng: bán 135,5 – mua 131,5 (không đổi)\n• Nhẫn 9999 PNJ: bán 130,5 – mua 126,0 (không đổi)\nSáng nay đoán: SJC không đoán chiều · Nhẫn giảm → giá đứng yên\nDự báo sơ bộ cho Thứ Hai 28/12: chưa có (chưa lấy được giá vàng thế giới mới).\nĐây là bản sơ bộ. Bản chính thức cập nhật lúc 7h sáng trên ứng dụng.",
+  "short": "SJC 135,5 · Nhẫn 130,5. Chính thức: 7h sáng."
  },
  "sent": {
   "ntfy": [
